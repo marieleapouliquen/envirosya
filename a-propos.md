@@ -25,8 +25,3 @@ Les ateliers sont proposés de façon ponctuelle, sur base du volontariat. Etud
 
 **Mme Marie-Léa POULIQUEN**  
 Enseignante de sciences environnementales, Ecole Américaine de Rennes
-
-
-![]({{ '/assets/img/posts/a-propos/20220407_114337.jpg' | relative_url }})
-
-L'équipe 2022 : Melody Chen, Keevan Kearns, Annika Johnson, Raina Sachdev, Juliette Whitecross, Claire Thorn, Adriana Bussel Alonso et Mme Marie-Léa Pouliquen
