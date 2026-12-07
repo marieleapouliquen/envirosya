@@ -25,9 +25,7 @@ Il y a cinq grands stades dans la vie d’une chenille. Le premier est celui de 
 
 hôte. Au deuxième stade, les premières rayures apparaissent sur son corps, de même qu’un triangle jaune se dessine sur la tête. Les deux paires de tentacules de la chenille commencent aussi à pousser. Au troisième stade, les tentacules sont plus longs et les rayures ou bandes sont plus distinctes. Au quatrième stade, des bandes blanches apparaissent sur le dos de la chenille. Finalement, à la fin du cinquième stade, la chenille a des bandes plus complexes et des petits pieds à côté de la tête.
 
-![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-03.png' | relative_url }})
-
-{: style="width: 419px"}
+![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-03.png' | relative_url }}){: style="width: 419px"}
 
 Une fois passés tous ces stades, la chenille se fait une coque, qu’on appelle une chrysalide. Elle y reste enfermée pendant près de deux semaines puis émerge sous la forme d’un beau papillon monarque.
 
@@ -41,9 +39,7 @@ Seulement, les populations de papillons monarques ont commencé à se réduire d
 
 Une idée a été proposée pour recréer de nouveaux habitats pour les papillons en plantant de l’asclépiade - une plante dont les Monarques se nourrissent - à côté des autoroutes.
 
-![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-05.jpg' | relative_url }})
-
-{: style="width: 394px"}
+![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-05.jpg' | relative_url }}){: style="width: 394px"}
 
 Ces jolis champs sont apparus comme une bonne chose pour les papillons et les humains. Cependant, les populations de papillons n'augmentaient pas. Pire, elles diminuaient pendant les périodes de migration et les scientifiques ont commencé à se demander pourquoi.
 
@@ -51,9 +47,7 @@ Pour répondre à cette question, Andrew Davis, un scientifique de l'Odum School
 
 Pour celà, ils ont créé les petits moniteurs (c’est la deuxième photo dans le schéma) de fréquence cardiaque pour les chenilles et ils les ont observé sous un microscope. Ensuite, ils ont mesuré la fréquence cardiaque des chenilles en présence de bruit autoroutier.
 
-![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-06.jpg' | relative_url }})
-
-{: style="width: 500px"}
+![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-06.jpg' | relative_url }}){: style="width: 500px"}
 
 Ils ont effectué trois tests différents pendant des périodes de temps différentes : deux heures, sept jours et douze jours. Les chercheurs ont aménagé deux pièces avec un éclairage et une température identiques, la seule différence est que l'une des pièces était équipée de deux grands haut-parleurs stéréo qui diffusaient en boucle le bruit d'une autoroute. Ce son était diffusé à un niveau de 75-80 décibels, ce qui correspond au volume normal d'une véritable autoroute. La deuxième pièce n'avait pas de haut-parleurs et le volume était de 45 décibels. Cette pièce servait de contrôle pour l'expérience. Une fois les chenilles de monarques placées dans chaque pièce, les scientifiques ont pu commencer à déterminer leurs réactions à leurs différents environnements.
 
@@ -67,9 +61,7 @@ Ce n'est pas le cas sur une période plus longue, car les chenilles se désensib
 
 Pour les insectes en particulier, des niveaux élevés de stress à long terme sont généralement corrélés à des niveaux d'agression.
 
-![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-08.jpg' | relative_url }})
-
-{: style="width: 401px"}
+![]({{ '/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-08.jpg' | relative_url }}){: style="width: 401px"}
 
 Certaines villes aux Etats-Unis avaient commencé à planter des Asclépiades à proximité des autoroutes pour attirer les papillons Monarques à cet endroit. Ce geste est certes bien intentionné et rend les routes plus belles, mais il ne tient pas compte de l’effet du bruit sur le développement des chenilles.
 

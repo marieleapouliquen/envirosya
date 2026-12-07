@@ -14,9 +14,7 @@ Au cours des dernières décennies, la pollution sonore anthropophonique a augme
 ### Ondes sonores et communication acoustique
 Le son est créé lorsque les objets vibrent comme par exemple une collision entre deux voitures. Quand on décrit les sons océaniques, on catégorise les sons par les paramètres de fréquence, longueur d'onde et intensité. Leur vitesse dépend de la capacité de transmission et de la densité du milieu dans lequel ils se propagent. Plus un milieu est dense et plus le son voyage vite. Dans l’air, le son voyage à près de 340 mètres par seconde et dans l’eau, à environ 1 500 mètres par seconde ce qui est plus de quatre fois plus rapide que dans l'air.
 
-![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/la-pollution-sonore-sous-marine-01.png' | relative_url }})
-
-{: style="width: 548px"}
+![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/la-pollution-sonore-sous-marine-01.png' | relative_url }}){: style="width: 548px"}
 
 Plus particulièrement, sous l'eau, la vitesse du son dans les océans est partiellement contrôlée par la température, la pression et la salinité de l'eau de mer. Les ondes sonores voyagent plus vite en eau salée qu'en eau douce (jusqu'à 33 mètres par seconde de différence !). C'est parce qu'il y a beaucoup plus de molécules, en particulier des molécules de sel, dans les océans.
 

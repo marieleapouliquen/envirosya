@@ -13,9 +13,7 @@ La pollution sonore est un danger invisible. On ne la voit pas, mais elle est n�
 
 Quelques exemples de facteurs à la pollution sonore dans les villes sont les transports (routier, ferroviaire, aérien), la construction et, dans une moindre mesure, les échos de voisinage. Ces nuisances sonores sont en fait partout dans les zones urbaines et s’étendent aux alentours.
 
-![]({{ '/assets/img/posts/comment-les-grenouilles-sont-elles-impactees-par-le-bruit-anthropique/comment-les-grenouilles-sont-elles-impac-01.jpg' | relative_url }})
-
-{: style="width: 259px"}
+![]({{ '/assets/img/posts/comment-les-grenouilles-sont-elles-impactees-par-le-bruit-anthropique/comment-les-grenouilles-sont-elles-impac-01.jpg' | relative_url }}){: style="width: 259px"}
 
 Les grenouilles sont un type d’animal touché par la pollution sonore. Les grenouilles sont des amphibiens sont de petits vertébrés qui ont besoin d’eau ou d’un environnement humide pour survivre. Elles vivent généralement dans les zones calmes des lacs d’eau douce, ainsi que dans les marais, les marécages, les tourbières. Malheureusement, de nombreuses autoroutes ont été construites dans les bois et près des étangs où vivent ces grenouilles et elles sont forcées de subir la pollution sonore produite par les voitures et les humains.
 
@@ -29,9 +27,7 @@ Tennessen dit aussi que: *“l'exposition au bruit a également affecté la fonc
 
 Cette étude est également importante car les recherches mesurent la coloration des sacs vocaux des grenouilles, en relation avec le niveau de stress.
 
-![]({{ '/assets/img/posts/comment-les-grenouilles-sont-elles-impactees-par-le-bruit-anthropique/comment-les-grenouilles-sont-elles-impac-02.jpg' | relative_url }})
-
-{: style="width: 482px"}
+![]({{ '/assets/img/posts/comment-les-grenouilles-sont-elles-impactees-par-le-bruit-anthropique/comment-les-grenouilles-sont-elles-impac-02.jpg' | relative_url }}){: style="width: 482px"}
 
 Le changement de couleur des sacs vocaux permet aux mâles d’attirer les femelles (couleur orange) mais le stress modifit cette capacité.
 

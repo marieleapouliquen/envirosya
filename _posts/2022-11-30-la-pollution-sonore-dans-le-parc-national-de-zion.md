@@ -9,9 +9,7 @@ ordre: 8
 image: "/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-01.jpg"
 source: "SYA22 5. Essais.docx (Impacts écologiques de la pollution sonore, SYA France 2021-22)"
 ---
-![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-01.jpg' | relative_url }})
-
-{: style="width: 218px"}
+![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-01.jpg' | relative_url }}){: style="width: 218px"}
 
 Zion National Park (ZNP) est une réserve naturelle dans l'Utah aux Etats-Unis, établi en 1919. Connu pour son canyon et vallée fluviale, le parc national attire de nombreux touristes de tout le pays et du monde.
 
@@ -21,15 +19,11 @@ Parce que le parc est une destination touristique populaire, il a connu une augm
 
 En septembre 2010, après une enquête approfondie sur les principales sources de nuisances sonores du parc, leurs effets sur la faune et la recherche de solutions, ZNP a publié un plan d'aménagement sonore détaillé (*Sound Management Plan* - SMP).
 
-![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-02.png' | relative_url }})
-
-{: style="width: 671px"}
+![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-02.png' | relative_url }}){: style="width: 671px"}
 
 Écoute réduite en raison de l’augmentation du niveau sonore ambiant
 
-![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-03.png' | relative_url }})
-
-{: style="width: 380px"}
+![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-03.png' | relative_url }}){: style="width: 380px"}
 
 Les deux objectifs du parc étaient de réduire la pollution sonore des activités du parc pour la faune et la santé humaine et de permettre aux visiteurs de découvrir les sons naturels du parc. Maintenant, grâce aux efforts du parc pour atténuer le bruit d'origine humaine et aux lois sur le bruit de l'État de l'Utah, le parc a réussi à réduire la pollution sonore et ses effets sur la faune.
 
@@ -39,9 +33,7 @@ De plus, les campings sont une cause importante de la pollution sonore durant la
 
 Le plan d'aménagement sonore présente des données sur la réduction d'écoute aux sons naturels en raison du volume de ces sources principales. À 3 décibels (dBA), les sons ambiants naturels sont compromis de 50 % près des sources sonores et de 30 % plus loin. À 20 dBA, cependant, le son naturel est compromis à 99 % à proximité et à 90 % plus loin. Les chercheurs du plan d'aménagement sonore ont également mesuré l'augmentation du bruit global dans le parc tout au long de la journée provenant de sources non naturelles. De 10 h à 16 h, les sources sonores ambiantes non naturelles contribuent en moyenne à 5 dBA au bruit ambiant naturel. Bien que cela puisse sembler être une petite différence par rapport au bruit ambiant, ce type de pollution sonore est dangereux pour plusieurs animaux du parc. Alors que la construction et le trafic routier ont diminué au fil du temps, atteignant un niveau historiquement bas à la fin des années 60, le trafic piétonnier a augmenté depuis lors, l'émergence d'un intérêt pour les parcs nationaux attirant des centaines de milliers de touristes chaque année.
 
-![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-04.png' | relative_url }})
-
-{: style="width: 688px"}
+![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-04.png' | relative_url }}){: style="width: 688px"}
 
 Nombre moyen de véhicules circulant dans le parc chaque semaine
 
@@ -69,9 +61,7 @@ Selon RATP Développement S.A., il y a jusqu'à 105 personnes dans la navette pa
 
 ![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-07.jpg' | relative_url }}){: style="width: 440px"}
 
-![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-08.jpg' | relative_url }})
-
-{: style="width: 443px"}
+![]({{ '/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-08.jpg' | relative_url }}){: style="width: 443px"}
 
 Cette initiative rend l’expérience plus agréable pour les visiteurs et aussi aide les animaux. Les sons qui viennent des véhicules peuvent perturber les animaux. Les animaux ont besoin d’un habitat silencieux pour communiquer entre eux, établir leur territoire, et aussi s’accoupler. Avant, quand il y avait plusieurs voitures dans le parc, les animaux se cachaient et essayaient d'éviter les rues où les voitures étaient. Maintenant, avec l’utilisation du système de navette et la diminution des voitures, les visiteurs peuvent mieux voir les animaux parce que sans utilisation des voitures, les animaux n'évitent pas les rues.
 

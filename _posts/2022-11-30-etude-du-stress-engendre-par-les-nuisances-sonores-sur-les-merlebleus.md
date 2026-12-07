@@ -25,17 +25,13 @@ Les premières informations recueillies par les chercheurs concernaient les nive
 
 ![]({{ '/assets/img/posts/etude-du-stress-engendre-par-les-nuisances-sonores-sur-les-merlebleus/etude-du-stress-engendre-par-les-nuisanc-02.png' | relative_url }}){: style="width: 170px"}
 
-![]({{ '/assets/img/posts/etude-du-stress-engendre-par-les-nuisances-sonores-sur-les-merlebleus/etude-du-stress-engendre-par-les-nuisanc-03.png' | relative_url }})
-
-{: style="width: 456px"}
+![]({{ '/assets/img/posts/etude-du-stress-engendre-par-les-nuisances-sonores-sur-les-merlebleus/etude-du-stress-engendre-par-les-nuisanc-03.png' | relative_url }}){: style="width: 456px"}
 
 En plus des informations sur les niveaux de corticostérone chez les Merlebleus de l'Ouest, les scientifiques ont également pris des données sur le succès d'éclosion en relation avec le bruit. Les données trouvées montrent qu'un environnement plus bruyant entraîne moins de succès d'éclosion pour ces oiseaux bleus. Les scientifiques de l'étude soupçonnent que cela peut être dû au fait que les appels d'accouplement sont noyés par le bruit et que les oiseaux sont donc incapables de trouver des partenaires et de se reproduire. Une autre hypothèse, relative aux niveaux plus élevés de corticostérone, est que les oiseaux sont plus stressés et en alerte plus élevée, et donc moins susceptibles de se reproduire en raison des menaces prédatrices perçues. Quelle que soit la cause, les données fournies par l'étude montrent qu'il y a un taux de réussite d'éclosion plus faible là où il y a plus de bruit.
 
 ![]({{ '/assets/img/posts/etude-du-stress-engendre-par-les-nuisances-sonores-sur-les-merlebleus/etude-du-stress-engendre-par-les-nuisanc-04.png' | relative_url }}){: style="width: 291px"}
 
-![]({{ '/assets/img/posts/etude-du-stress-engendre-par-les-nuisances-sonores-sur-les-merlebleus/etude-du-stress-engendre-par-les-nuisanc-05.jpg' | relative_url }})
-
-{: style="width: 356px"}
+![]({{ '/assets/img/posts/etude-du-stress-engendre-par-les-nuisances-sonores-sur-les-merlebleus/etude-du-stress-engendre-par-les-nuisanc-05.jpg' | relative_url }}){: style="width: 356px"}
 
 Enfin, la pollution sonore continue d'être un énorme problème pour les animaux sensibles au bruit et les écosystèmes qu'ils habitent. Le bruit est un facteur de stress pour les oiseaux, ce qui les empêche de communiquer et de se sentir à l'aise dans leur environnement. Cet inconfort peut les empêcher de se reproduire régulièrement, de se sentir suffisamment à l'aise pour chercher de la nourriture et de communiquer avec les autres membres de leur espèce. Si la pollution sonore continue d'être un problème, l'avenir du merlebleu devrait faire face à une énorme baisse de la population, ce qui peut être préjudiciable à la population car elle lutte également contre la déforestation et le changement climatique. Nathan Kleist de l'université du Colorado dit *"il commence à y avoir plus de preuves que la pollution sonore devrait être incluse, en plus de tous les autres facteurs de dégradation de l'habitat, lors de l'élaboration de plans de protection des zones pour la faune”.* À l'avenir, la pollution sonore doit être considérée comme un facteur de protection des merles bleus car cette étude a fourni des preuves significatives de son impact néfaste sur ces oiseaux.
 

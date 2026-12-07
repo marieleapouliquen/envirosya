@@ -133,7 +133,7 @@ for i, (es, slug) in enumerate(zip(essays, SLUGS)):
     md = re.sub(r"!\[([^\]]*)\]\(IMGBASE([^)\s#]+)(?:#w(\d+))?\)",
                 lambda m: f"![{m.group(1)}]({{{{ '{m.group(2)}' | relative_url }}}})" + (f'{{: style="width: {m.group(3)}px"}}' if m.group(3) else ""), md)
     # une image par paragraphe
-    md = re.sub(r"(!\[[^\]]*\]\([^)]*\)(?:\{:[^}]*\})?)[ \t]*(?=\S)", r"\1\n\n", md)
+    md = re.sub(r"(!\[[^\]]*\]\([^)]*\)(?:\{:[^}]*\})?)[ \t]*(?=[^\s{])", r"\1\n\n", md)
     md = re.sub(r"(\S)[ \t]*(!\[[^\]]*\]\()", r"\1\n\n\2", md)
     # intertitres en gras seul sur une ligne -> titres
     md = re.sub(r"^\*\*([^*\n]{3,90})\*\*\s*$", r"### \1", md, flags=re.M)

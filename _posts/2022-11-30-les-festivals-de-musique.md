@@ -9,9 +9,7 @@ ordre: 12
 image: "/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-01.jpg"
 source: "SYA22 5. Essais.docx (Impacts écologiques de la pollution sonore, SYA France 2021-22)"
 ---
-![]({{ '/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-01.jpg' | relative_url }})
-
-{: style="width: 383px"}
+![]({{ '/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-01.jpg' | relative_url }}){: style="width: 383px"}
 
 La pollution sonore est devenue un problème important ces dernières années avec l'augmentation des technologies bruyantes. Dans notre société actuelle, nous entendons constamment des sons : que ce soit des voitures, des oiseaux ou de l'eau, ils nous entourent toujours. La pollution sonore risque de noyer les sons naturels que nous aimons entendre, et de les remplacer par des bruits désagréables qui pourraient perturber notre vie quotidienne et nuire à l'écosystème.
 
@@ -21,9 +19,7 @@ Non seulement les festivals de musique occupent de l'espace (les spectateurs peu
 
 Ce niveau incroyablement élevé n'est pas sain pour les humains ni les voisins alentour, qui ont posé des plaintes pour nuisances sonores, ainsi que pour les animaux qui habitent la zone locale.
 
-![]({{ '/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-02.png' | relative_url }})
-
-{: style="width: 435px"}
+![]({{ '/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-02.png' | relative_url }}){: style="width: 435px"}
 
 Le festival Coachella est un exemple intéressant. Il se déroule chaque année en avril, à Indio, dans le désert de Californie. Une étude réalisée par la ville d'Indio en 2009 a montré que les voitures et le trafic local créaient plus de pollution dans la ville que les six jours du festival lui-même.Au fil du temps, des changements ont déjà été remarqués dans le comportement des oiseaux d'Indio (Université de Loyola Marymount), notamment au niveau de leur chant et dans leur choix de pollinisation, des changements qui pourraient être liés au festival lui-même.
 
@@ -43,9 +39,7 @@ Bien que les études sur l'Ultra Music Festival se soient concentrées sur les p
 
 Pour contribuer à remédier à la situation de pollution sonore créée par les festivals de musique, les particuliers et les grandes entreprises doivent s'impliquer davantage dans la recherche de solutions.
 
-![]({{ '/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-03.png' | relative_url }})
-
-{: style="width: 417px"}
+![]({{ '/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-03.png' | relative_url }}){: style="width: 417px"}
 
 Mesures du taux de cortisol chez les poissons d’aquarium
 

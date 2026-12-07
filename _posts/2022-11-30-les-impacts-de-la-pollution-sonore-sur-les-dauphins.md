@@ -11,9 +11,7 @@ source: "SYA22 5. Essais.docx (Impacts écologiques de la pollution sonore, SYA 
 ---
 La pollution sonore a de graves effets sur le monde entier. C’est ennuyeux pour les humains, désagréable dans les villes, et dans tous les cas indésirable. Mais, la pollution sonore a d'énormes conséquences sur les animaux aussi, en particulier les animaux marins.
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/les-impacts-de-la-pollution-sonore-sur-l-01.jpg' | relative_url }})
-
-{: style="width: 351px"}
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/les-impacts-de-la-pollution-sonore-sur-l-01.jpg' | relative_url }}){: style="width: 351px"}
 
 Les dauphins sont surtout touchés par la pollution sonore sous-marine; c'est-à-dire les sons des bateaux, des opérations minières sous-marines, et le chalutage. Les dauphins communiquent en cliquant leurs dents. Ils utilisent aussi l’écholocation pour sonder leur environnement et déterminer où se trouvent les poissons (leur nourriture), s'il y a un danger, ou pour retrouver leur groupe. La pollution sonore nuit à la communication acoustique de l’espèce. Dans la suite, l’article donnera un définition plus précise de la pollution sonore, une explication de ses impacts sur les dauphins, et des solutions pour intervenir.
 

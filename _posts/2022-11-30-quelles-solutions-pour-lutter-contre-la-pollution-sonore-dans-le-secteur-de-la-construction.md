@@ -14,9 +14,7 @@ La pollution sonore est un problème de santé publique. L'Organisation Mondiale
 ### Les murs végétalisés
 Pour lutter contre la pollution sonore dans les villes, on peut commencer par améliorer l’isolation acoustique des rues et des bâtiments. Par-exemple, mettre de la verdure sur la façade d’un bâtiment permet de créer un écran acoustique et d’atténuer la propagation des bruits, par effet d’absorption.
 
-![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-01.png' | relative_url }})
-
-{: style="width: 394px"}
+![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-01.png' | relative_url }}){: style="width: 394px"}
 
 ![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-02.jpg' | relative_url }}){: style="width: 328px"}
 
@@ -32,9 +30,7 @@ L’aménagement des espaces verts combiné aux propriétés et attributs des vo
 
 Selon une étude portée par la Commission Européenne, la végétalisation des murs et des toits adoucit l'environnement urbain. De plus, c’est une technique naturelle et relativement peu coûteuse, par rapport aux techniques utilisant des matériaux fabriqués. Cette méthode présente donc de nombreux avantages.
 
-![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-03.png' | relative_url }})
-
-{: style="width: 279px"}
+![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-03.png' | relative_url }}){: style="width: 279px"}
 
 ### Absorption et dispersion du bruit à l’intérieur des bâtiments
 Une solution pour améliorer l’acoustique des bâtiments consiste à utiliser des matériaux qui absorbent ou qui dispersent le bruit.
@@ -49,9 +45,7 @@ De façon générale, à l’aide d’un matériau plus fibreux le bruit est mie
 
 On peut absorber l’ensemble des ondes avec des absorbeurs de bruit de trois catégories différentes: les **absorbants poreux**, les **absorbants de résonance** et les **absorbants simples**.
 
-![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-04.png' | relative_url }})
-
-{: style="width: 206px"}
+![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-04.png' | relative_url }}){: style="width: 206px"}
 
 Les absorbants poreux peuvent être des matériaux fibreux ou des mousses à cellules ouvertes. Les matériaux fibreux absorbent le bruit quand les fibres sont touchées par les ondes, ils se plient et dégagent de la chaleur. Ce processus de conversion de l’énergie acoustique en chaleur a pour résultat d’absorber le bruit. Pour la mousse à cellules ouvertes, elle utilise le mouvement de l’air qui vient de l’onde sonore et pousse les particules d’air dans des passages étroits qui étouffent le bruit.
 
@@ -80,9 +74,7 @@ L'UE a fait quelques changements, sur les types de pneu que l’on peut utiliser
 
 ![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-07.png' | relative_url }}){: style="width: 185px"}
 
-![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-08.png' | relative_url }})
-
-{: style="width: 199px"}
+![]({{ '/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-08.png' | relative_url }}){: style="width: 199px"}
 
 En conclusion, la pollution sonore est un problème grave pour les gens qui vivent dans les lieux urbains puisqu'elle peut affecter la santé. La recherche montre qu’une augmentation dans l'exposition de bruits a des liens avec des problèmes de pression de sang élevé, un sommeil moindre, une accélération du rythme cardiaque, la constriction cardiovasculaire, des difficultés respiratoire etc.
 

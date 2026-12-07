@@ -31,9 +31,7 @@ Les baleines et les dauphins sont largement tributaires du son pour leurs foncti
 
 Des études ont montré que la pollution par les sonars blesse directement les baleines.
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/les-impacts-de-la-pollution-sonore-gener-02.png' | relative_url }})
-
-{: style="width: 325px"}
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/les-impacts-de-la-pollution-sonore-gener-02.png' | relative_url }}){: style="width: 325px"}
 
 Sons sous-marins produits par les activités humaines - © Nature
 

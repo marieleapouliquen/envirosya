@@ -15,9 +15,7 @@ Il y a environ 50 000 orques dans le monde, et environ 2 500 orques vivent dans 
 
 Pendant les dernières décennies, la pollution sonore a beaucoup augmenté avec plus de technologie et plus de bateaux dans les mers. Donc, à cause de ça, les orques doivent changer leurs habitudes, et elles luttent pour faire des choses basiques afin de rester en vie. Beaucoup d’orques sont même morts à cause de cette pollution. Les mammifères marins, dont les orques, utilisent le son sous-marin comme principal moyen de communication et d'évaluation de leur environnement.
 
-![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/comment-la-pollution-sonore-affecte-t-el-01.jpg' | relative_url }})
-
-{: style="width: 634px"}
+![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/comment-la-pollution-sonore-affecte-t-el-01.jpg' | relative_url }}){: style="width: 634px"}
 
 Le son est essentiel à la communication et important pour la navigation, la recherche de nourriture et l'évitement des prédateurs. Les ondes sonores se déplacent dans l'eau à une vitesse d'environ 1,5 km/sec (0,9 m/sec), ce qui est 4,5 fois plus rapide que le son se déplaçant dans l'air. Les épaulards comptent probablement sur la production et la réception de sons pour naviguer, communiquer et chasser dans des eaux sombres ou troubles. Dans ces conditions, la vue est peu utile. La pollution sonore des océans provient d'activités humaines telles que la navigation commerciale, les études sismiques, l'exploration pétrolière et les sonars militaires. Tous ces bruits constituent de graves menaces pour la vie marine.
 

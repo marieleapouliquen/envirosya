@@ -39,9 +39,7 @@ On peut aussi planter des arbres car ceux-ci contribuent à absorber le bruit. U
 
 Enfin, il y a beaucoup de solutions qui sont faciles et les autres qui ne sont pas vraiment faciles. Si on réussit à réduire notre bruit excessif, on pourrait aider tous les animaux, y compris les oiseaux. En aidant les oiseaux, on aide l'environnement et l'écosystème aussi. Même s’il ya des solutions plus difficile, on peut faire de notre mieux pour réduire la pollution sonore parce que tout compte.
 
-![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/consequences-generales-de-la-pollution-s-03.png' | relative_url }})
-
-{: style="width: 576px"}
+![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/consequences-generales-de-la-pollution-s-03.png' | relative_url }}){: style="width: 576px"}
 
 <https://www.nonoise.org/library/handbook/handbook.htm>
 

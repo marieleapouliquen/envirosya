@@ -9,9 +9,7 @@ ordre: 7
 image: "/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-01.jpg"
 source: "SYA22 5. Essais.docx (Impacts écologiques de la pollution sonore, SYA France 2021-22)"
 ---
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-01.jpg' | relative_url }})
-
-{: style="width: 425px"}
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-01.jpg' | relative_url }}){: style="width: 425px"}
 
 La pollution sonore affecte tous les organismes, même les humains qui causent ces bruits. Les animaux peuvent être gravement affectés car ils ne sont pas habitués à ces bruits étrangers et ils ne peuvent pas s’adapter à la même vitesse que les machines et les sons anthropiques se développent. Tout cela cause une grande perturbation dans leur existence et peut même affecter la santé et le bien être des espèces.
 
@@ -21,9 +19,7 @@ Les pieuvres font partie de la famille des céphalopodes; elles peuvent mesurer 
 
 La plupart des pieuvres habitent près des fonds des océans où ils peuvent facilement se camoufler pour chasser et éviter des prédateurs. Ils ont aussi de l’encre noire dans leur corps qu’ils peuvent employer pour s’échapper. Les octopus ont trois cœurs, deux qui alimentent les branchies et un cœur qui alimente le reste de son corps. Les trois cœurs d’octopus s'arrêtent quand il nage donc c’est pour ca que les pieuvre préfèrent ramper comme c’est beaucoup plus fatigant de nager.
 
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-02.jpg' | relative_url }})
-
-{: style="width: 279px"}
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-02.jpg' | relative_url }}){: style="width: 279px"}
 
 Les pieuvres vivent dans les profondeurs et sont aujourd’hui affectées par la pollution sonore produite par les activités humaines.
 
@@ -51,9 +47,7 @@ Comme les statocystes sont responsables de l'équilibre et de l’orientation sp
 
 ![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-04.jpg' | relative_url }}){: style="width: 320px"}
 
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-05.jpg' | relative_url }})
-
-{: style="width: 300px"}
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-05.jpg' | relative_url }}){: style="width: 300px"}
 
 Il y a des lois et réglementations déjà mises en place pour réduire la pollution sonore. Les Nations Unies, particulièrement les *‘United Nations Convention on the Law of the Sea’* (UNCLOS) ont des lois restrictives sur le bruit dans les océans. L’Article 194 déclare que toutes les mesures possibles contre la pollution sonore sont mises en place afin de prévenir, réduire et contrôler la pollution de l'environnement maritime. L’UNCLOS est responsable de l’application de cette loi. Par contre, c’est toujours difficile d’assurer cette application donc ce n’est pas complètement efficace. Une solution qui pourrait avoir un impact plus important est l’identification des zones sensibles à l'échelle d’un pays. Le gouvernement des pays peuvent créer des initiatives pour identifier des zones maritimes qui abritent des espèces marines qui sont très sensibles à la pollution sonore. Ils peuvent aussi identifier les périodes de l'année comme la période de reproduction ou de migration ou les espèces sont les plus vulnérables.
 

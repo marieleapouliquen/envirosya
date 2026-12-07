@@ -9,9 +9,7 @@ ordre: 6
 image: "/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/les-impacts-de-la-pollution-sonore-sur-l-01.jpg"
 source: "SYA22 5. Essais.docx (Impacts écologiques de la pollution sonore, SYA France 2021-22)"
 ---
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/les-impacts-de-la-pollution-sonore-sur-l-01.jpg' | relative_url }})
-
-{: style="width: 347px"}
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/les-impacts-de-la-pollution-sonore-sur-l-01.jpg' | relative_url }}){: style="width: 347px"}
 
 La vie marine dépend de la communication acoustique pour survivre. Les bruits chroniques perturbent leurs habitudes et causent des dommages irréversibles à de nombreuses espèces. Dr. Ryan Day, de l’*Institut d'Etudes Marines et Antarctiques*, dit que *“nous ne nous attendions pas à ce que d'autres bruits provenant de la navigation et d'une station de pompage voisine puissent infliger des dommages similaires aux langoustes.”*
 

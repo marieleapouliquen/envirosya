@@ -21,9 +21,7 @@ Il y a plusieurs espèces d'oiseaux dans le monde qui sont affectées par le bru
 
 La pollution sonore peut créer un stress chronique chez les oiseaux et affecter leurs interférences cognitives, c'est-à-dire leurs habitudes, leur physiologie générale et leur succès reproductif **(9)**. Ensuite la pollution sonore affecte leur comportement, leur forme physique, leur croissance… Les scientifiques ont montré que le bruit constant peut former un *“couverture acoustique”* qui étouffe les signaux sonores qui viennent des oiseaux. Or les oiseaux ont besoin de signaux sonores pour détecter leurs prédateurs, et leurs propres espèces **(10)**. La pollution sonore affecte donc de nombreux aspects de la vie des oiseaux.
 
-![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/comment-le-trafic-routier-affecte-t-il-l-02.png' | relative_url }})
-
-{: style="width: 618px"}
+![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/comment-le-trafic-routier-affecte-t-il-l-02.png' | relative_url }}){: style="width: 618px"}
 
 Source : https://www.sciencedirect.com/science/article/abs/pii/S2214574521000699
 

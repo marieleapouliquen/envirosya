@@ -9,9 +9,7 @@ ordre: 14
 image: "/assets/img/posts/bruit-anthropique-et-communication-des-chauve-souris/bruit-anthropique-et-communication-des-c-01.png"
 source: "SYA22 5. Essais.docx (Impacts écologiques de la pollution sonore, SYA France 2021-22)"
 ---
-![]({{ '/assets/img/posts/bruit-anthropique-et-communication-des-chauve-souris/bruit-anthropique-et-communication-des-c-01.png' | relative_url }})
-
-{: style="width: 332px"}
+![]({{ '/assets/img/posts/bruit-anthropique-et-communication-des-chauve-souris/bruit-anthropique-et-communication-des-c-01.png' | relative_url }}){: style="width: 332px"}
 
 Les chiroptères, communément appelés chauves-souris, sont une espèce de mammifères placentaires comptant près de 1 400 sous-espèces. Ici nous nous concentrerons sur les chauve-souris *“à queue libre”* du Brésil *(Tadarida brasiliensis)* et les chauve-souris *“à oreilles de souris”* *(Myotis myotis)*.
 
@@ -23,9 +21,7 @@ Le bruit anthropique, c’est-à-dire causé par l'homme directement ou indirect
 
 Bien que les chauves-souris soient capables de voir, elles ont développé une méthode unique et sophistiquée d'utilisation des sons qui leur permet de se déplacer et de trouver de la nourriture dans le noir : l'écholocation. Cette technique consiste à émettre des impulsions sonores à haute fréquence par la bouche ou par le nez et en écoutant l'écho de l’onde sonore. Cet écho donne à la chauve-souris de nombreuses informations qui lui permettent de connaître la taille, la forme et la texture des objets dans son environnement. Cette fonction est essentielle pour que les chauves-souris puissent se nourrir et trouver de la nourriture.
 
-![]({{ '/assets/img/posts/bruit-anthropique-et-communication-des-chauve-souris/bruit-anthropique-et-communication-des-c-02.png' | relative_url }})
-
-{: style="width: 434px"}
+![]({{ '/assets/img/posts/bruit-anthropique-et-communication-des-chauve-souris/bruit-anthropique-et-communication-des-c-02.png' | relative_url }}){: style="width: 434px"}
 
 Les capacités d’écholocation des chauve-souris sont perturbées par la pollution sonore. Des études ont démontré que le bruit de la circulation routière affecte l’efficacité de la recherche de nourriture des chauves-souris M. Myotis, qui chassent principalement des insectes se déplaçant sur le sol. Ces effets nuisibles ont été observés sur d’autres espèces de chauves-souris et plusieurs études ont montré l’impact négatif des routes plus larges et d’un trafic important (30 à 40 000 véhicules par jour).
 
