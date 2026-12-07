@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{%- if page.categories contains "travaux" -%}{%- assign rubrique = "Travaux de classe" -%}{%- assign rub_url = "/travaux-de-classe/" -%}
+{%- elsif page.categories contains "sorties" -%}{%- assign rubrique = "Sorties pédagogiques" -%}{%- assign rub_url = "/sorties-pedagogiques/" -%}
+{%- else -%}{%- assign rubrique = "Évènements" -%}{%- assign rub_url = "/evenements/" -%}{%- endif -%}
+{%- if page.tags contains "sya22" and page.tags contains "acoustique" -%}{%- assign rubrique = "Pollution sonore et écologie (SYA 22)" -%}{%- assign rub_url = "/travaux-de-classe/pollution-sonore-et-ecologie/" -%}{%- endif -%}
+<article class="content post">
+  <p class="post-meta">
+    <a class="sticker" href="{{ rub_url | relative_url }}">{{ rubrique }}</a>
+    <span>{% include date-fr.html date=page.date %}</span>
+    {%- if page.auteurs %}<span>par {{ page.auteurs }}</span>{% endif %}
+  </p>
+  {{ content }}
+</article>
+<nav class="post-nav" aria-label="Articles">
+  {%- if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span>Article précédent</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+  {%- if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Article suivant</span>{{ page.next.title }}</a>{% endif %}
+</nav>

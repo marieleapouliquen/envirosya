@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{%- assign liste = site.categories[page.categorie] -%}
+<div class="content">{{ content }}</div>
+<div class="cards">
+  {%- for p in liste %}{% include card.html post=p %}{% endfor %}
+</div>

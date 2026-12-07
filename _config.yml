@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------
+#  Enviro'SYA, Jekyll / GitHub Pages
+#  Reconstitution du blog club-environnement-sya-france.fr
+#  (WordPress + OceanWP + Elementor, 2021-2023) : le blog de classe
+#  et de l'Enviro'Club de School Year Abroad France (École américaine de Rennes).
+#  Mise en page reprise de l'original : colonne de menu jaune à gauche,
+#  bandeau de titre vert lime, panneaux arrondis rose, lime, turquoise et pêche.
+# ---------------------------------------------------------------
+
+title: "Enviro'SYA"
+tagline: "Les sciences environnementales à l'École américaine de Rennes"
+description: "Blog de classe et de l'Enviro'Club de School Year Abroad France (2021-2023) : travaux d'élèves, sorties pédagogiques, évènements et station météo."
+author: "Marie-Léa Pouliquen"
+lang: fr
+locale: fr_FR
+timezone: Europe/Paris
+
+# Le site est servi sous le domaine du site principal : https://www.marieleapouliquen.com/envirosya/
+# (le workflow de publication règle baseurl automatiquement).
+url: "https://www.marieleapouliquen.com"
+baseurl: "/envirosya"
+
+youtube: "https://www.youtube.com/@envirosya"
+wunderground: "https://www.wunderground.com/dashboard/pws/IRENNE21"
+geosons: "https://www.marieleapouliquen.com/geosons/"
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+# Articles aux mêmes adresses que sur l'ancien blog : /les-salins-de-gruissan/
+permalink: /:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "laquo", "raquo"]
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - tools/
+  - vendor/
+  - .jekyll-cache/

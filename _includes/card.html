@@ -1,0 +1,13 @@
+{%- assign p = include.post -%}
+{%- assign img_ok = false -%}
+{%- if p.image -%}{%- assign found = site.static_files | where: "path", p.image | first -%}{%- if found -%}{%- assign img_ok = true -%}{%- endif -%}{%- endif -%}
+<article class="card">
+  <a class="card-img{% unless img_ok %} card-ph{% endunless %}" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {%- if img_ok %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy">{% else %}<span>{{ p.title | slice: 0 }}</span>{% endif -%}
+  </a>
+  <div class="card-body">
+    <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+    <p class="card-meta">{% include date-fr.html date=p.date %}{% if p.auteurs %} · par {{ p.auteurs }}{% endif %}</p>
+    <p class="card-excerpt">{{ p.content | strip_html | normalize_whitespace | truncatewords: 22, "…" }}</p>
+  </div>
+</article>

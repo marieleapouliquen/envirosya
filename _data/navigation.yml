@@ -1,0 +1,17 @@
+# Menu de la colonne de gauche (ordre de l'ancien site, mars 2023)
+- titre: "À propos"
+  url: /a-propos/
+- titre: "Travaux de classe"
+  url: /travaux-de-classe/
+  sous:
+    - { titre: "Introduction", url: /travaux-de-classe/introduction/ }
+    - { titre: "Géologie et paysages", url: /travaux-de-classe/geologie-et-paysages/ }
+    - { titre: "Météo et climat", url: /travaux-de-classe/meteo-et-climat/ }
+    - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }
+    - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
+- titre: "Évènements"
+  url: /evenements/
+- titre: "Sorties pédagogiques"
+  url: /sorties-pedagogiques/
+- titre: "Nos vidéos"
+  url: /nos-videos/

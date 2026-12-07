@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- comment -%} Page d'un thème des « Travaux de classe » : texte, travaux de classe, activités et sorties liées {%- endcomment -%}
+<div class="content">
+  {{ content }}
+</div>
+{%- if page.sous_pages %}
+<section class="panel lime">
+  <h2>Nos travaux de classe</h2>
+  <ul class="pills">
+    {%- for s in page.sous_pages %}
+    <li><a href="{% if s.url contains '://' %}{{ s.url }}{% else %}{{ s.url | relative_url }}{% endif %}">{{ s.titre }}</a></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+{%- if page.tag %}
+{%- assign liees = site.posts | where_exp: "p", "p.tags contains page.tag" %}
+{%- if liees.size > 0 %}
+<section class="related">
+  <h2>Activités et sorties pédagogiques</h2>
+  <div class="cards">
+    {%- for p in liees %}{% include card.html post=p %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
+{%- endif %}

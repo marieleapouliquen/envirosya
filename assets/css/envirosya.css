@@ -1,0 +1,174 @@
+/* Enviro'SYA : reprise de la charte du blog club-environnement-sya-france.fr (OceanWP + Elementor, 2022-2023)
+   Colonne de menu jaune, bandeau vert lime, panneaux arrondis rose, lime, turquoise et pêche.
+   Titres Ranchers / RocknRoll One, texte Roboto. */
+:root{
+  --jaune:#ffde4f; --jaune2:#f4cc18; --lime:#c4e045; --turquoise:#22cad3; --rose:#fdb6ff; --peche:#ffece0;
+  --vert:#237f67; --vert2:#44bf4f; --vert3:#5ca827; --bleu:#4298d5; --orange:#ffa000; --encre:#111;
+  --side:200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--encre);font-family:Roboto,system-ui,sans-serif;font-size:16px;line-height:1.7}
+img{max-width:100%;height:auto;display:block}
+a{color:#0f8f97;text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{color:var(--vert)}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:#fff;padding:10px 16px}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--vert);outline-offset:2px}
+
+/* ---- Colonne de menu ---- */
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--jaune);display:flex;flex-direction:column;overflow-y:auto;z-index:20}
+.side .logo{display:block;padding:22px 20px 18px}
+.side .logo img{width:160px;margin:0 auto}
+.side ul{list-style:none;margin:0;padding:0}
+#side-nav>ul>li>a{display:block;padding:20px 22px;background:var(--jaune2);color:#000;text-decoration:none;font-weight:500;font-size:14px;line-height:1.35;border-bottom:1px solid #e9bd06}
+#side-nav>ul>li>a:hover,#side-nav>ul>li.current>a{background:var(--turquoise);color:#fff}
+#side-nav .sub{background:var(--jaune);padding:6px 0 8px}
+#side-nav .sub a{display:block;padding:6px 22px 6px 30px;color:#000;font-size:13.5px;text-decoration:none;line-height:1.35}
+#side-nav .sub a:hover,#side-nav .sub li.current a{color:var(--vert);font-weight:700}
+#side-nav li.ext a{background:var(--jaune);font-style:italic}
+
+/* ---- Partie principale ---- */
+.page{margin-left:var(--side);min-height:100vh;display:flex;flex-direction:column}
+.topbar{display:none}
+.page-header{background:var(--lime);padding:43px 40px;text-align:center}
+.page-header-title{margin:0;color:#fff;font-family:Ranchers,Roboto,sans-serif;font-weight:400;font-size:26px;line-height:1.3;letter-spacing:3.2px;text-shadow:0 1px 1px rgba(60,90,0,.35)}
+main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min-width:0;overflow-wrap:break-word}
+.layout-post main,.layout-page main{max-width:900px}
+
+/* texte courant */
+.content{font-size:16px}
+.content h2,.content h3,.content h4{font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;line-height:1.3;color:#000}
+.content h2{font-size:24px;margin:1.6em 0 .5em;color:var(--vert)}
+.content h3{font-size:20px;margin:1.4em 0 .4em}
+.content h4{font-size:17px;margin:1.2em 0 .3em}
+.content>*:first-child{margin-top:0}
+.content p{margin:0 0 1em}
+.content blockquote{margin:1.4em 0;padding:14px 22px;background:var(--peche);border-left:5px solid var(--orange);border-radius:0 18px 18px 0}
+.content blockquote p:last-child{margin-bottom:0}
+.content img{margin:22px auto;border-radius:6px;max-height:760px;width:auto}
+.content a{overflow-wrap:anywhere}
+.content ul,.content ol{padding-left:1.4em}
+.content table{border-collapse:collapse;margin:1.4em 0}
+.content td,.content th{border:1px solid #ddd;padding:6px 10px}
+
+.btn{display:inline-block;padding:10px 22px;border-radius:30px;background:var(--vert);color:#fff!important;text-decoration:none;font-weight:500}
+.btn:hover{background:#000}
+.btn-light{background:#fff;color:var(--vert)!important}
+.btn-light:hover{background:var(--jaune);color:#000!important}
+
+/* ---- Panneaux arrondis (page d'accueil, thèmes) ---- */
+.panel{border-radius:60px;padding:44px 64px;margin:0 0 32px}
+.panel h2{font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:22px;line-height:1.4;margin:0 0 14px;color:#000}
+.panel.pink{background:var(--rose)}
+.panel.lime{background:var(--lime)}
+.panel.cyan{background:var(--turquoise);color:#fff}
+.panel.cyan h2{color:#fff}
+.panel.cyan a:not(.btn){color:#fff}
+.panel.peach{background:var(--peche)}
+.panel p{font-size:15px}
+.intro,.meteo,.sons{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.intro-img{border-radius:6px;width:100%}
+.meteo-side{text-align:center}
+.meteo-side img{width:220px;margin:0 auto 14px;border-radius:50%;border:4px solid #fff}
+.sons img{border-radius:6px}
+.rubriques{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.mosaic{display:grid;grid-template-columns:repeat(3,110px);gap:10px}
+.mosaic img{width:110px;height:110px;object-fit:cover;border-radius:4px}
+.rubriques-list{list-style:none;margin:0;padding:0;text-align:center}
+.rubriques-list a{display:inline-block;padding:4px 0;font-family:"RocknRoll One",Roboto,sans-serif;font-size:24px;text-decoration:none;line-height:1.5}
+.rubriques-list a:hover{text-decoration:underline}
+.r-bleu{color:var(--bleu)}.r-vert{color:#3f7f12}.r-orange{color:#c55f00}.r-blanc{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.pills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.pills a{display:inline-block;padding:10px 20px;border-radius:30px;background:#fff;color:#000;text-decoration:none;font-weight:500}
+.pills a:hover{background:var(--jaune)}
+.theme-panel{margin-top:36px}
+
+/* ---- Thèmes des travaux de classe ---- */
+.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin-top:28px}
+.theme{display:flex;flex-direction:column;gap:6px;padding:30px 30px 34px;border-radius:40px;text-decoration:none;color:#000;min-height:170px;transition:transform .15s}
+.theme:hover{transform:translateY(-3px);color:#000}
+.theme strong{font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:21px;line-height:1.3}
+.theme span{font-size:14.5px}
+.t-intro{background:var(--jaune)}.t-geo{background:var(--peche)}.t-meteo{background:var(--turquoise);color:#fff}.t-meteo:hover{color:#fff}.t-eco{background:var(--lime)}.t-ac{background:var(--rose)}
+@media (prefers-reduced-motion:reduce){.theme{transition:none}.theme:hover{transform:none}}
+
+/* ---- Cartes d'articles ---- */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:26px;margin:20px 0}
+.card{display:flex;flex-direction:column;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 1px 0 #e9e9e9,0 0 0 1px #eee}
+.card-img{display:block;aspect-ratio:4/3;background:#f3f3f3;overflow:hidden}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-ph{display:flex;align-items:center;justify-content:center;background:var(--lime);text-decoration:none}
+.card:nth-child(4n+2) .card-ph{background:var(--rose)}
+.card:nth-child(4n+3) .card-ph{background:var(--turquoise)}
+.card:nth-child(4n+4) .card-ph{background:var(--jaune)}
+.card-ph span{font-family:Ranchers,Roboto,sans-serif;font-size:64px;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.12)}
+.card-body{padding:18px 20px 22px}
+.card h3{margin:0 0 6px;font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:17px;line-height:1.35}
+.card h3 a{color:#000;text-decoration:none}
+.card h3 a:hover{color:var(--vert);text-decoration:underline}
+.card-meta{margin:0 0 8px;font-size:13px;color:#555}
+.card-excerpt{margin:0;font-size:14px;color:#333;line-height:1.55}
+.related,.derniers{margin-top:44px}
+.related h2,.derniers h2{font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:22px;color:var(--vert)}
+
+/* ---- Articles ---- */
+.post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 28px;font-size:14px;color:#444}
+.sticker{display:inline-block;padding:4px 14px;border-radius:20px;background:var(--jaune);color:#000!important;text-decoration:none;font-weight:500}
+.sticker:hover{background:var(--turquoise);color:#fff!important}
+.post-nav{display:flex;justify-content:space-between;gap:20px;max-width:900px;margin:40px auto 0;padding-top:22px;border-top:2px solid var(--lime)}
+.post-nav a{display:flex;flex-direction:column;max-width:48%;color:#000;text-decoration:none;font-weight:500}
+.post-nav a span{font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--vert);font-weight:700}
+.post-nav a:hover{color:var(--vert)}
+.post-nav .next{text-align:right;margin-left:auto}
+
+/* ---- Pied de page ---- */
+.site-footer{padding:26px 40px 30px;text-align:center;font-size:13px;color:#000;border-top:1px solid #eee}
+.site-footer p{margin:0 0 4px}
+.site-footer .small{font-size:12px;color:#555}
+
+/* ---- Écrans moyens et mobiles ---- */
+@media (max-width:1100px){
+  .intro,.meteo,.sons{grid-template-columns:1fr;gap:24px}
+  .rubriques{grid-template-columns:1fr}
+  .mosaic{justify-content:center}
+}
+@media (max-width:960px){
+  .side{position:static;width:auto;display:contents}
+  .side .logo{display:none}
+  #side-nav{display:none;background:var(--jaune)}
+  #side-nav.open{display:block}
+  .wrap{display:flex;flex-direction:column}
+  .page{margin-left:0}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:var(--jaune);order:-2}
+  #side-nav{order:-1}
+  .topbar-brand{font-family:Ranchers,Roboto,sans-serif;font-size:22px;color:var(--vert);text-decoration:none;letter-spacing:1px}
+  .menu-toggle{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border:0;border-radius:24px;background:var(--jaune2);font:500 15px Roboto,sans-serif;color:#000;cursor:pointer}
+  .burger,.burger::before,.burger::after{display:block;width:18px;height:2px;background:#000;position:relative}
+  .burger::before,.burger::after{content:"";position:absolute;left:0}
+  .burger::before{top:-6px}.burger::after{top:6px}
+  .wrap>.page{display:contents}
+  .page-header{order:0}
+  main{order:1}
+  .site-footer{order:2}
+  .page-header{padding:30px 20px}
+  main{padding:32px 20px 44px}
+  .panel{border-radius:36px;padding:32px 26px}
+}
+@media (max-width:520px){
+  .mosaic{grid-template-columns:repeat(3,1fr)}
+  .mosaic img{width:100%;height:auto;aspect-ratio:1}
+  .rubriques-list a{font-size:20px}
+  .page-header-title{font-size:22px;letter-spacing:2px}
+  .post-nav{flex-direction:column}
+  .post-nav a{max-width:none}
+  .post-nav .next{text-align:left;margin-left:0}
+}
+
+/* ---- Galeries « En images » (photos des dossiers SYA) ---- */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:18px 0 8px}
+.gallery a{display:block;aspect-ratio:4/3;overflow:hidden;border-radius:10px;background:#f3f3f3}
+.content .gallery img{width:100%;height:100%;max-height:none;object-fit:cover;margin:0;border-radius:0;transition:transform .2s}
+.gallery a:hover img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.content .gallery img{transition:none}.gallery a:hover img{transform:none}}

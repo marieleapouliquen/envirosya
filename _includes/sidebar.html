@@ -1,0 +1,25 @@
+<header class="side" id="site-header">
+  <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/site/logo-envirosya.png' | relative_url }}" alt="Enviro'SYA" width="160" height="160"></a>
+  <nav id="side-nav" aria-label="Menu principal">
+    <ul>
+      {%- for item in site.data.navigation %}
+      {%- assign current = false %}
+      {%- if page.url contains item.url %}{% assign current = true %}{% endif %}
+      {%- if item.url == "/travaux-de-classe/" and page.categories contains "travaux" %}{% assign current = true %}{% endif %}
+      {%- if item.url == "/evenements/" and page.categories contains "evenements" %}{% assign current = true %}{% endif %}
+      {%- if item.url == "/sorties-pedagogiques/" and page.categories contains "sorties" %}{% assign current = true %}{% endif %}
+      <li{% if current %} class="current"{% endif %}>
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.titre }}</a>
+        {%- if item.sous %}
+        <ul class="sub">
+          {%- for s in item.sous %}
+          <li{% if page.url contains s.url %} class="current"{% endif %}><a href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.titre }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+      <li class="ext"><a href="{{ site.geosons }}">Aller sur Géosons</a></li>
+    </ul>
+  </nav>
+</header>

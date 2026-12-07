@@ -1,0 +1,57 @@
+---
+layout: default
+title: "Accueil"
+header_title: "Accueil"
+---
+<section class="panel pink intro">
+  <div class="intro-text">
+    <h2>Les Sciences Environnementales<br>à l’École Américaine de Rennes</h2>
+    <p>Ce site est conçu pour vous faire découvrir les travaux que nous réalisons en classe et sur le terrain, dans le cadre de l’enseignement de sciences ou en lien avec celui-ci, ainsi que les projets portés par les membres de l’Enviro’Club.</p>
+    <p><a class="btn" href="{{ '/a-propos/' | relative_url }}">En savoir +</a></p>
+  </div>
+  <img class="intro-img" src="{{ '/assets/img/site/accueil.jpg' | relative_url }}" alt="La promotion SYA France en sortie pédagogique" width="571" height="428">
+</section>
+
+<section class="panel lime rubriques">
+  <div class="mosaic" aria-hidden="true">
+    {%- assign vignettes = "IMG-1343-150x150.jpg,IMG_0920-150x150.jpg,ecoute-ville-150x150.png,Image-from-iOS-5-150x150.jpg,sud3-150x150.png,Image-from-iOS-2-150x150.jpg" | split: "," %}
+    {%- for v in vignettes %}<img src="{{ '/assets/img/site/' | append: v | relative_url }}" alt="" width="150" height="150" loading="lazy">{% endfor %}
+  </div>
+  <ul class="rubriques-list">
+    <li><a class="r-bleu" href="{{ '/travaux-de-classe/' | relative_url }}">Travaux de classe</a></li>
+    <li><a class="r-vert" href="{{ '/sorties-pedagogiques/' | relative_url }}">Sorties pédagogiques</a></li>
+    <li><a class="r-orange" href="{{ '/evenements/' | relative_url }}">Évènements à l’école</a></li>
+    <li><a class="r-blanc" href="{{ '/nos-videos/' | relative_url }}">Nos vidéos</a></li>
+  </ul>
+</section>
+
+<section class="panel cyan meteo">
+  <div>
+    <h2>La Station Météo</h2>
+    <p>Depuis l’été 2022, l’École héberge une petite station équipée de capteurs de température, pression, humidité atmosphériques, un pluviomètre et un anémomètre.</p>
+    <p>Chaque mois, nous effectuons une analyse de nos données, que nous résumons sous la forme d’un bulletin météorologique.</p>
+    <p><a class="btn btn-light" href="{{ '/travaux-de-classe/bulletins-meteo/' | relative_url }}">Nos bulletins météo</a></p>
+  </div>
+  <div class="meteo-side">
+    {%- assign st = site.static_files | where: "path", "/assets/img/posts/bulletins-meteo/IMG-1316.jpg" | first %}
+    {%- if st %}<img src="{{ st.path | relative_url }}" alt="La station météo de l’École" width="300" height="300" loading="lazy">{% endif %}
+    <p>Les relevés sont également retransmis en temps réel sur la plateforme <a href="{{ site.wunderground }}"><em>Wunderground</em></a>.</p>
+  </div>
+</section>
+
+<section class="panel peach sons">
+  <div>
+    <h2>Cartographie sonore</h2>
+    <p>L’environnement n’est pas qu’affaire de sciences mais aussi de sens ! Observer, écouter, ressentir puis décrire… l’environnement se vit et se raconte.</p>
+    <p>Découvrez notre série de cartes postales réalisées au fil de l’inspiration et… des sons !</p>
+    <p><a class="btn" href="{{ site.geosons }}carte/">La carte des sons, sur Géosons</a></p>
+  </div>
+  <a href="{{ site.geosons }}carte/"><img src="{{ '/assets/img/site/au-fil.jpg' | relative_url }}" alt="Carte de Rennes et de ses environs avec les points d’écoute des élèves" width="988" height="542" loading="lazy"></a>
+</section>
+
+<section class="derniers">
+  <h2>Derniers articles</h2>
+  <div class="cards">
+    {%- for p in site.posts limit: 6 %}{% include card.html post=p %}{% endfor %}
+  </div>
+</section>
