@@ -19,7 +19,18 @@ Les recherches ont été effectuées en binôme. Chaque groupe a rendu une synth
 
 ### Les travaux des élèves (SYA22)
 
+Les seize études ont été rassemblées dans un document collectif, « Impacts écologiques de la pollution sonore », réalisé par les classes de Sciences Environnementales de SYA France en 2021-22.
+
+{%- assign travaux = site.posts | where_exp: "p", "p.tags contains 'sya22'" | sort: "ordre" %}
+
+#### Partie 1 : la pollution sonore dans le milieu océanique
+
 <div class="cards">
-{%- assign travaux = site.posts | where_exp: "p", "p.tags contains 'sya22'" %}
-{%- for p in travaux %}{% include card.html post=p %}{% endfor %}
+{%- for p in travaux %}{% if p.partie == 1 %}{% include card.html post=p %}{% endif %}{% endfor %}
+</div>
+
+#### Partie 2 : la pollution sonore dans le milieu continental
+
+<div class="cards">
+{%- for p in travaux %}{% if p.partie == 2 %}{% include card.html post=p %}{% endif %}{% endfor %}
 </div>

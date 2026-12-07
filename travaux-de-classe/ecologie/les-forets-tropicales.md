@@ -27,19 +27,14 @@ Dans le cadre de ce projet, nous avons aussi eu la chance de recevoir Sylvain Le
 
 ### Les travaux des élèves (SYA22)
 
-Les extraits médicinaux  
-par Izzy et Gaby
+Chaque groupe a présenté son travail sous une forme créative : voici les vidéos réalisées par les élèves.
 
-L'érosion des sols  
-par James et Zed
+<div class="videos">
+{% include youtube.html id="C2Uxhqduyfw" titre="Les extraits médicinaux" auteurs="Izzy et Gaby" %}
+{% include youtube.html id="HSfW5xW1ClI" titre="L’érosion des sols" auteurs="James et Zed" %}
+{% include youtube.html id="dSaodweFjLA" titre="La protection des forêts tropicales" auteurs="Raina et Hannah" %}
+{% include youtube.html id="QCVzebLmos4" titre="L’érosion des sols à Madagascar" auteurs="Adriana, Katarina et Jack" %}
+{% include youtube.html id="UTJMNVjkn9g" titre="Les éléphants des forêts tropicales" auteurs="Kay, Mollie et Ariadna" %}
+</div>
 
-La protection des forêts tropicales  
-par Raina et Hannah
-
-L'érosion des sols à Madagascar  
-par Adriana, Katarina et Jack
-
-### La forêt amazonienne par Michaela et Julia
-
-Les éléphants des forêts tropicales  
- par Mollie, Kay et Ariadna
+Également présenté : *La forêt amazonienne*, par Michaela et Julia.
