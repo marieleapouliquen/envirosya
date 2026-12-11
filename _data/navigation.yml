@@ -9,6 +9,15 @@
     - { titre: "Météo et climat", url: /travaux-de-classe/meteo-et-climat/ }
     - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }
     - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
+- titre: "Fiches de cours"
+  url: /fiches-de-cours/
+  sous:
+    - { titre: "Écologie", url: /fiches-de-cours/ecologie/ }
+    - { titre: "Géologie", url: /fiches-de-cours/geologie/ }
+    - { titre: "Climatologie", url: /fiches-de-cours/climatologie/ }
+    - { titre: "Océanographie", url: /fiches-de-cours/oceanographie/ }
+    - { titre: "Physico-chimie de l'atmosphère", url: /fiches-de-cours/physico-chimie-de-latmosphere/ }
+    - { titre: "Pollution de l'air", url: /fiches-de-cours/pollution-de-lair/ }
 - titre: "Évènements"
   url: /evenements/
 - titre: "Sorties pédagogiques"

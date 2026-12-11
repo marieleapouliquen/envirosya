@@ -24,7 +24,23 @@ youtube: "https://www.youtube.com/@envirosya"
 wunderground: "https://www.wunderground.com/dashboard/pws/IRENNE21"
 geosons: "https://www.marieleapouliquen.com/geosons/"
 
+# Fiches de cours (déplacées depuis Terra Klima, décembre 2026)
+collections:
+  fiches:
+    output: true
+    permalink: /fiches-de-cours/:title/
+
+domaines:
+  - { id: ecologie, titre: "Écologie" }
+  - { id: geologie, titre: "Géologie" }
+  - { id: climatologie, titre: "Climatologie" }
+  - { id: oceanographie, titre: "Océanographie" }
+  - { id: physico-chimie-de-latmosphere, titre: "Physico-chimie de l'atmosphère" }
+  - { id: pollution-de-lair, titre: "Pollution de l'air" }
+
 defaults:
+  - scope: { path: "", type: fiches }
+    values: { layout: fiche }
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "" }

@@ -1,0 +1,17 @@
+---
+title: "Fiches de cours"
+permalink: /fiches-de-cours/
+layout: default
+---
+<div class="content"><p class="lead">Cours et fiches thématiques de sciences de la Terre et du climat, en six domaines.</p></div>
+{%- for d in site.domaines %}
+{%- assign fiches = site.fiches | where_exp: "p", "p.domaines contains d.id" | sort: "date" -%}
+<section class="fiches-domaine">
+  <h2 class="fiches-titre"><a href="{{ '/fiches-de-cours/' | append: d.id | append: '/' | relative_url }}">{{ d.titre }}</a></h2>
+  {%- if fiches.size > 0 %}
+  <div class="cards">{% for p in fiches %}{% include card.html post=p %}{% endfor %}</div>
+  {%- else %}
+  <p><a class="sticker" href="{{ '/fiches-de-cours/' | append: d.id | append: '/' | relative_url }}">Voir la rubrique</a></p>
+  {%- endif %}
+</section>
+{%- endfor %}
