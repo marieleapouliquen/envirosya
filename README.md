@@ -9,11 +9,9 @@ Reconstitution du blog **club-environnement-sya-france.fr** (2021-2023), le blog
 - **Page d'accueil** : la sauvegarde navigateur de janvier 2023 (textes, photo de groupe, vignettes, logo).
 - **Introduction** : la page « Enviro'SYA » de terraklima.fr (programme, objectifs, bibliographie).
 
-Les liens vers « Au fil des sons », « À l'écoute de ma ville » et la carte sonore renvoient vers le site Géosons.
-
 ## Images
 
-Seules 18 images de contenu ont été retrouvées : sur la Wayback Machine ou dans le site Géosons. Les autres n'ont jamais été archivées. Elles restent référencées dans le Markdown et sont masquées tant que le fichier manque. Pour en remettre une, il suffit de déposer le fichier au chemin indiqué dans `tools/images-manquantes.tsv`, colonne `chemin_dans_le_site`.
+Seules 18 images de contenu ont été retrouvées : sur la Wayback Machine ou dans les sauvegardes locales. Les autres n'ont jamais été archivées. Elles restent référencées dans le Markdown et sont masquées tant que le fichier manque. Pour en remettre une, il suffit de déposer le fichier au chemin indiqué dans `tools/images-manquantes.tsv`, colonne `chemin_dans_le_site`.
 
 Les articles sans image affichent une vignette de couleur dans les listes.
 
@@ -42,7 +40,7 @@ Puis ouvrir http://localhost:4011/envirosya/.
 
 ## Publication
 
-Le workflow `.github/workflows/pages.yml` construit et publie le site sur GitHub Pages à chaque envoi sur `main`, comme pour Géosons.
+Le workflow `.github/workflows/pages.yml` construit et publie le site sur GitHub Pages à chaque envoi sur `main`.
 
 ## Visages floutés
 

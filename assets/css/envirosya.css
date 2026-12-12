@@ -28,7 +28,6 @@ a:hover{color:var(--vert)}
 #side-nav .sub{background:var(--sable);padding:6px 0 8px}
 #side-nav .sub a{display:block;padding:6px 22px 6px 30px;color:#000;font-size:13.5px;text-decoration:none;line-height:1.35}
 #side-nav .sub a:hover,#side-nav .sub li.current a{color:var(--vert);font-weight:700}
-#side-nav li.ext a{background:var(--sable);font-style:italic}
 
 /* ---- Partie principale ---- */
 .page{margin-left:var(--side);min-height:100vh;display:flex;flex-direction:column}
