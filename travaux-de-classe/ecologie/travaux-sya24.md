@@ -14,12 +14,10 @@ Cette page rassemble les travaux d’écologie réalisés par les élèves de SY
 
 ## Les posters
 
-Cliquez sur un poster pour l’ouvrir en grand.
-
 ### Parcs et espaces naturels
 
-{% include posters.html liste=site.data.posters.parcs %}
+{% include posters.html theme="parcs" %}
 
 ### L’eau
 
-{% include posters.html liste=site.data.posters.eau %}
+{% include posters.html theme="eau" %}

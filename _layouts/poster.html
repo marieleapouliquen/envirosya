@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{%- if page.theme == "climat" -%}{%- assign rubrique = "Le système Terre" -%}{%- assign rub_url = "/travaux-de-classe/le-systeme-terre/#climat" -%}
+{%- else -%}{%- assign rubrique = "Essais et posters d’écologie (SYA 24)" -%}{%- assign rub_url = "/travaux-de-classe/ecologie/travaux-sya24/" -%}{%- endif -%}
+{%- assign pdf = "/assets/posters/" | append: page.slug | append: ".pdf" | relative_url -%}
+<article class="content post poster-page{% if page.etroit %} etroit{% endif %}">
+  <p class="post-meta">
+    <a class="sticker" href="{{ rub_url | relative_url }}">{{ rubrique }}</a>
+    <span>Poster · SYA 24</span>
+    {%- if page.auteurs %}<span>par {{ page.auteurs }}</span>{% endif %}
+  </p>
+  {{ content }}
+  {%- for i in (1..page.pages) %}
+  <a href="{{ pdf }}"><img src="{{ '/assets/posters/' | append: page.slug | append: '-page-' | append: i | append: '.jpg' | relative_url }}" alt="Poster : {{ page.title }}{% if page.pages > 1 %} (page {{ i }}){% endif %}"></a>
+  {%- endfor %}
+  <p><a class="btn" href="{{ pdf }}">Ouvrir le poster en PDF</a></p>
+</article>

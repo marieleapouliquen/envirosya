@@ -1,6 +1,7 @@
 # Menu de la colonne de gauche (architecture de décembre 2026 ; les adresses des pages n'ont pas changé)
 # « prefixe » : les pages dont l'adresse contient ce chemin allument aussi l'entrée
 # « prefixes » : même chose pour une sous-entrée
+# « posters » : thèmes des posters (dossier _posters) rattachés à la sous-entrée
 # « categorie » : les articles de cette catégorie allument l'entrée du menu
 - titre: "Accueil"
   url: /
@@ -10,8 +11,8 @@
   categorie: travaux
   sous:
     - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
-    - { titre: "Le système Terre", url: /travaux-de-classe/le-systeme-terre/, prefixes: [/travaux-de-classe/meteo/, /travaux-de-classe/climat/, /travaux-de-classe/bulletins-meteo/] }
-    - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }
+    - { titre: "Le système Terre", url: /travaux-de-classe/le-systeme-terre/, posters: [climat], prefixes: [/travaux-de-classe/meteo/, /travaux-de-classe/climat/, /travaux-de-classe/bulletins-meteo/] }
+    - { titre: "Écologie", url: /travaux-de-classe/ecologie/, posters: [parcs, eau] }
     - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
 - titre: "Projets et activités"
   url: /projets-et-activites/

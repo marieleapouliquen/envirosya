@@ -47,20 +47,12 @@ header_title: "Accueil"
     {%- assign n = 0 %}
     {%- assign ecrits = site.posts | where_exp: "p", "p.categories contains 'travaux'" | where_exp: "p", "p.auteurs" %}
     {%- for p in ecrits %}{% if n < 3 %}{% assign img = site.static_files | where: "path", p.image | first %}{% if img %}{% include card.html post=p %}{% assign n = n | plus: 1 %}{% endif %}{% endif %}{% endfor %}
-    {%- for groupe in site.data.posters %}{% for p in groupe[1] %}{% if p.accueil %}
-    {%- assign pdf = '/assets/posters/' | append: p.id | append: '.pdf' | relative_url %}
-    <article class="card">
-      <a class="card-img card-poster" href="{{ pdf }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/posters/' | append: p.id | append: '.jpg' | relative_url }}" alt="" loading="lazy"></a>
-      <div class="card-body">
-        <h3><a href="{{ pdf }}">{{ p.titre }}</a></h3>
-        <p class="card-meta">Poster (PDF){% if p.auteurs %} · par {{ p.auteurs }}{% endif %}</p>
-      </div>
-    </article>
-    {%- endif %}{% endfor %}{% endfor %}
+    {%- assign posters = site.posters | where: "accueil", true | sort: "ordre" %}
+    {%- for p in posters %}{% include card.html post=p %}{% endfor %}
   </div>
   <ul class="pills pills-liens">
     <li><a href="{{ '/travaux-de-classe/ecologie/travaux-sya24/' | relative_url }}">Essais et posters d’écologie</a></li>
-    <li><a href="{{ '/travaux-de-classe/climat/posters-climats-du-passe/' | relative_url }}">Posters sur les climats du passé</a></li>
+    <li><a href="{{ '/travaux-de-classe/le-systeme-terre/' | relative_url }}#climat">Posters sur les climats du passé</a></li>
     <li><a href="{{ '/travaux-de-classe/pollution-sonore-et-ecologie/' | relative_url }}">Études sur la pollution sonore</a></li>
   </ul>
 </section>

@@ -1,11 +1,4 @@
-<div class="posters">
-  {%- for p in include.liste %}
-  {%- assign pdf = '/assets/posters/' | append: p.id | append: '.pdf' | relative_url %}
-  <a class="poster" href="{{ pdf }}">
-    <span class="poster-img"><img src="{{ '/assets/posters/' | append: p.id | append: '.jpg' | relative_url }}" alt="" loading="lazy"></span>
-    <strong>{{ p.titre }}</strong>
-    {%- if p.auteurs %}<span class="poster-auteurs">{{ p.auteurs }}</span>{% endif %}
-    <span class="poster-pdf">Voir le poster (PDF)</span>
-  </a>
-  {%- endfor %}
+{%- assign liste = site.posters | where: "theme", include.theme | sort: "ordre" -%}
+<div class="cards">
+  {%- for p in liste %}{% include card.html post=p %}{% endfor %}
 </div>

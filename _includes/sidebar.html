@@ -7,6 +7,7 @@
       {%- if page.url == item.url %}{% assign current = true %}{% endif %}
       {%- if item.url != "/" and page.url contains item.url %}{% assign current = true %}{% endif %}
       {%- if item.prefixe and page.url contains item.prefixe %}{% assign current = true %}{% endif %}
+      {%- if item.prefixe and page.collection == "posters" %}{% assign current = true %}{% endif %}
       {%- if item.categorie and page.categories contains item.categorie %}{% assign current = true %}{% endif %}
       {%- for s in item.sous %}
       {%- if page.url contains s.url %}{% assign current = true %}{% endif %}
@@ -19,6 +20,7 @@
           {%- for s in item.sous %}
           {%- assign sub_current = false %}
           {%- if page.url contains s.url %}{% assign sub_current = true %}{% endif %}
+          {%- if page.collection == "posters" and s.posters contains page.theme %}{% assign sub_current = true %}{% endif %}
           {%- for x in s.prefixes %}{% if page.url contains x %}{% assign sub_current = true %}{% endif %}{% endfor %}
           {%- if s.categorie and page.categories contains s.categorie %}{% assign sub_current = true %}{% endif %}
           <li{% if sub_current %} class="current"{% endif %}><a href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.titre }}</a></li>

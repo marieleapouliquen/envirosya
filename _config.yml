@@ -23,7 +23,14 @@ baseurl: "/envirosya"
 youtube: "https://www.youtube.com/@envirosya"
 wunderground: "https://www.wunderground.com/dashboard/pws/IRENNE21"
 
+collections:
+  posters:
+    output: true
+    permalink: /posters/:title/
+
 defaults:
+  - scope: { path: "", type: posters }
+    values: { layout: poster }
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "" }

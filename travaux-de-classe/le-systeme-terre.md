@@ -38,6 +38,6 @@ La climatologie permet d’étudier le fonctionnement du système atmosphérique
 
 Dans ce module, les élèves découvrent les mécanismes qui déterminent les climats et les facteurs naturels et anthropiques qui contribuent à leur évolution.
 
-<ul class="pills pills-liens">
-  <li><a href="{{ '/travaux-de-classe/climat/posters-climats-du-passe/' | relative_url }}">Posters : les climats du passé (SYA 24)</a></li>
-</ul>
+### Les posters des élèves
+
+{% include posters.html theme="climat" %}
