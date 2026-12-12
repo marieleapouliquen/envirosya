@@ -12,7 +12,7 @@
   sous:
     - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
     - { titre: "Le système Terre", url: /le-systeme-terre/, posters: [climat], prefixes: [/travaux-de-classe/meteo/, /travaux-de-classe/climat/, /travaux-de-classe/bulletins-meteo/] }
-    - { titre: "Les écosystèmes", url: /les-ecosystemes/, posters: [parcs, eau], prefixes: [/travaux-de-classe/pollution-sonore-et-ecologie/] }
+    - { titre: "Les écosystèmes", url: /les-ecosystemes/, posters: [parcs, eau] }
 - titre: "Projets et activités"
   url: /projets-et-activites/
   sous:
