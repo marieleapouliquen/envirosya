@@ -50,6 +50,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 .content img{margin:22px auto;border-radius:6px;max-height:760px;width:auto}
 .content a{overflow-wrap:anywhere}
 .content .photo-centree{width:240px;margin:22px auto 18px;border-radius:14px}
+.content h2[id],.content h3[id]{scroll-margin-top:20px}
 .pills-centre{justify-content:center}
 .content hr{margin:2.4em 0 1.4em;border:0;border-top:2px solid var(--sauge)}
 .content ul,.content ol{padding-left:1.4em}

@@ -12,6 +12,15 @@ Les activités proposées permettent de découvrir ces concepts à différentes 
 
 Une attention particulière est portée aux écosystèmes locaux et aux interactions entre les activités humaines et les dynamiques écologiques.
 
+<nav aria-label="Sommaire de la page">
+<ul class="pills pills-liens">
+  <li><a href="#essais">Essais</a></li>
+  <li><a href="#posters">Posters</a></li>
+  <li><a href="#forets-tropicales">Forêts tropicales</a></li>
+  <li><a href="#acoustique">Pollution sonore</a></li>
+</ul>
+</nav>
+
 ### Les essais des élèves
 {: #essais}
 
