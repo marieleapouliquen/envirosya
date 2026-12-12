@@ -3,7 +3,7 @@ title: "Sur le sentier du Menez Hom"
 date: "2021-09-30 12:28:44"
 categories: ["sorties"]
 tags: ["geologie"]
-image: "/assets/img/posts/sur-le-sentier-du-menez-hom/20210916_160657.jpg"
+image: "/assets/img/posts/sur-le-sentier-du-menez-hom/view4.png"
 source: "terraklima.fr/sortie-terrain-sur-le-sentier-du-menez-hom/"
 ---
 

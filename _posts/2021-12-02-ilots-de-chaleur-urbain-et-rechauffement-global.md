@@ -3,7 +3,7 @@ title: "Îlots de chaleur urbains et réchauffement global"
 date: "2021-12-02 15:55:38"
 categories: ["evenements"]
 tags: ["climat"]
-image: "/assets/img/posts/ilots-de-chaleur-urbain-et-rechauffement-global/icu-rennes.jpg"
+image: "/assets/img/posts/ilots-de-chaleur-urbain-et-rechauffement-global/20211202_094356-1-1024x768-1.jpg"
 source: "terraklima.fr/rencontre-avec-des-chercheurs-en-climatologie-urbaine/"
 ---
 

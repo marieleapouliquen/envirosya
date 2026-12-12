@@ -3,7 +3,7 @@ title: "La Fresque du Climat"
 date: "2021-11-25 18:16:14"
 categories: ["evenements"]
 tags: ["climat"]
-image: "/assets/img/posts/la-fresque-du-climat/fresque-climat.png"
+image: "/assets/img/posts/la-fresque-du-climat/vignette-fresque.jpg"
 source: "terraklima.fr/atelier-fresque-du-climat/"
 ---
 

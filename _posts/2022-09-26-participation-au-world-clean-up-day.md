@@ -3,11 +3,11 @@ title: "Participation au World Clean Up Day"
 date: "2022-09-26 14:51:13"
 categories: ["evenements"]
 tags: ["ecologie"]
-image: "/assets/img/posts/participation-au-world-clean-up-day/wcleanup3.jpg"
+image: "/assets/img/posts/participation-au-world-clean-up-day/world-cleanup-day.png"
 source: "terraklima.fr/evenement-world-clean-up-day-2022/"
 ---
 
-![]({{ '/assets/img/posts/participation-au-world-clean-up-day/logo-cleanUp.jpg' | relative_url }}){: style="width: 150px"}
+![Logo du World Cleanup Day]({{ '/assets/img/posts/participation-au-world-clean-up-day/world-cleanup-day.png' | relative_url }}){: style="width: 320px"}
 
 La **Journée mondiale du nettoyage (World Clean Up Day)** est un initiative inspiré de l’opération “Let’s do it”. Initié en 2007 par Rainer Nolvak, en Estonie, ce mouvement lance à la population, le défi de nettoyer le pays en quelques heures seulement. Avec un taux de participation de 4% (50 000 participants) dès sa première édition, le mouvement est un succès ! Très vite, l’initiative s’étend et en septembre 2018, le mouvement se déploie dans 156 pays et mobilise plus de 17 millions de personnes.
 

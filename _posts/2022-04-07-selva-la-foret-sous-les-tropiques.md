@@ -3,7 +3,7 @@ title: "Selva, la forêt sous les Tropiques"
 date: "2022-04-07 13:05:45"
 categories: ["evenements"]
 tags: ["ecologie"]
-image: "/assets/img/posts/selva-la-foret-sous-les-tropiques/bigstock-aerial-photo-609884.jpg"
+image: "/assets/img/posts/selva-la-foret-sous-les-tropiques/foret-manaus.jpg"
 source: "terraklima.fr/projection-de-selva-la-foret-sous-les-tropiques/"
 ---
 
@@ -14,6 +14,10 @@ Sylvain est biologiste de formation. Aujourd’hui, il exerce les métiers de ci
 ### **Qu’est-ce que la *Selva* ?**
 
 Selva est le mot espagnol pour désigner la jungle, cette forêt tropicale, dense et peuplée de créatures insolites. Présente en Amérique latine, en Afrique centrale et en Indonésie, la jungle revêt pour nos yeux d’occidentaux des airs de mystère. Cette semaine, nous avons la chance de recevoir à l’École quelqu’un qui a séjourné dans l’une de ces contrées.
+
+![Forêt tropicale inondée, aux arbres élancés, près de Manaus]({{ '/assets/img/posts/selva-la-foret-sous-les-tropiques/foret-manaus.jpg' | relative_url }})
+
+*La forêt tropicale à proximité de Manaus, au Brésil. © Surfing the Planet*
 
 ### **Le film**
 
