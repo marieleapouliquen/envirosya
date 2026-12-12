@@ -2,7 +2,6 @@
 title: "Le système Terre"
 permalink: "/travaux-de-classe/le-systeme-terre/"
 layout: "theme"
-tags_lies: ["geologie", "meteo", "climat"]
 ---
 
 ## Géologie
