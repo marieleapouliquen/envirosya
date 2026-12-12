@@ -79,5 +79,4 @@ L’écoute devient également un support d’expression et de création : à tr
 
 <ul class="pills pills-liens">
   <li><a href="{{ '/travaux-de-classe/pollution-sonore-et-ecologie/' | relative_url }}">Impacts écologiques de la pollution sonore (SYA 22)</a></li>
-  <li><a href="{{ '/raconter-lenvironnement-en-cartes-postales-sonores/' | relative_url }}">Cartes postales sonores (SYA 23)</a></li>
 </ul>
