@@ -6,8 +6,8 @@ tag: "geologie"
 sous_pages: [{"titre": "Paysages de France (SYA 23)", "url": "/travaux-de-classe/geologie-et-paysages/paysages-de-france/"}]
 ---
 
-**Qu’est-ce qu’une roche ?** A première vue, la réponse est simple : les roches sont des objets solides que l’on trouve au sol. Elles peuvent prendre la forme de petits cailloux, de gros rochers voire de blocs étendus sur plusieurs centaines de mètres. Elles sont à l’origine des reliefs et de la diversité des paysages que nous observons.
+Les paysages que nous observons sont le résultat d’une longue histoire géologique et de processus qui se poursuivent encore aujourd’hui. La nature des roches, leur organisation, les mouvements tectoniques et les processus d’érosion contribuent à façonner les reliefs et à déterminer les caractéristiques des milieux.
 
-L’étude des gisements rocheux est l’objet de la géologie. Cette discipline nous renseigne sur la nature des socles rocheux et, à travers l’observation de leur agencement, retrace les grands événements qui ont marqué la Terre.
+L’étude des paysages constitue ainsi une porte d’entrée pour comprendre la dynamique de la Terre. À partir de cartes, de photographies et d’observations de terrain, les élèves apprennent à identifier les grandes structures géologiques, à reconnaître les principales familles de roches et à interpréter les formes du relief.
 
-Les roches façonnent les paysages mais représentent aussi des ressources pour les sociétés humaines. Ainsi, depuis des siècles, les hommes exploitent la roche pour construire des demeures et sculpter des effigies.
+La géologie permet également d’interroger les relations entre les sociétés humaines et leur environnement : exploitation des ressources minérales, matériaux de construction, occupation des territoires et héritages géologiques.

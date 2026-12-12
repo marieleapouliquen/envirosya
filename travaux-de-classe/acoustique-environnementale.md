@@ -6,6 +6,10 @@ tag: "acoustique"
 sous_pages: [{"titre": "Impacts écologiques de la pollution sonore (SYA 22)", "url": "/travaux-de-classe/pollution-sonore-et-ecologie/"}]
 ---
 
-Aujourd’hui, les paysages acoustiques naturels se dégradent en raison de la perte rapide de biodiversité et des espèces contribuant à la richesse de l’environnement acoustique, comme les oiseaux. D’autre part, les bruits générés par les activités humaines envahissent de plus en plus nos paysages. Ces perturbations ont un impact sur notre santé (stress, hypertension, perte d’audition…) mais aussi sur les espèces qui utilisent le son pour communiquer et s’orienter dans l’espace. En interférant avec les vocalisations de ces animaux, le bruit des activités humaines tend à altérer l’équilibre écologique.
+L’environnement possède aussi une dimension sonore. Les sons produits par les organismes vivants, les phénomènes naturels et les activités humaines composent des paysages acoustiques qui caractérisent les milieux et renseignent sur leur fonctionnement.
 
-Dans ce module, nous nous intéressons à l’environnement sonore. Le but est d’apprendre à l’écouter, à le décrire avec des mots et à le caractériser avec des mesures.
+L’acoustique environnementale permet d’étudier ces paysages sonores, leur diversité et leurs transformations. Elle s’intéresse notamment à l’écologie acoustique, à la communication sonore des espèces et aux effets de la pollution sonore sur les organismes vivants et les sociétés humaines.
+
+Dans ce module, les élèves apprennent à écouter, identifier et caractériser les sons qui composent leur environnement. Des enregistrements et des mesures acoustiques leur permettent d’explorer les propriétés des paysages sonores et d’interroger les relations entre activités humaines, biodiversité et qualité des milieux.
+
+L’écoute devient également un support d’expression et de création : à travers la réalisation de cartes postales sonores, les élèves sont invités à décrire, interpréter et raconter les environnements qu’ils traversent.

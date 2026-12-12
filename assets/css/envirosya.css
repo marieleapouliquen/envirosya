@@ -49,6 +49,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 .content blockquote p:last-child{margin-bottom:0}
 .content img{margin:22px auto;border-radius:6px;max-height:760px;width:auto}
 .content a{overflow-wrap:anywhere}
+.content hr{margin:2.4em 0 1.4em;border:0;border-top:2px solid var(--sauge)}
 .content ul,.content ol{padding-left:1.4em}
 .content table{border-collapse:collapse;margin:1.4em 0}
 .content td,.content th{border:1px solid #ddd;padding:6px 10px}
@@ -68,8 +69,10 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 .panel.cyan a:not(.btn){color:#fff}
 .panel.peach{background:var(--creme)}
 .panel p{font-size:15px}
-.intro,.meteo,.sons{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.intro-img{border-radius:6px;width:100%}
+.meteo,.sons{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.intro-text{columns:2;column-gap:44px;margin-bottom:18px}
+.intro-text p{margin:0 0 1em;orphans:3;widows:3}
+.panel .intro-chapo{font-size:17px;line-height:1.55}
 .meteo-side{text-align:center}
 .meteo-side img{width:220px;margin:0 auto 14px;border-radius:50%;border:4px solid #fff}
 .sons img{border-radius:6px}
@@ -133,7 +136,8 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 
 /* ---- Écrans moyens et mobiles ---- */
 @media (max-width:1100px){
-  .intro,.meteo,.sons{grid-template-columns:1fr;gap:24px}
+  .intro-text{columns:1}
+  .meteo,.sons{grid-template-columns:1fr;gap:24px}
   .rubriques{grid-template-columns:1fr}
   .mosaic{justify-content:center}
 }
