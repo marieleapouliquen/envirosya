@@ -13,6 +13,17 @@ L’étude des paysages constitue ainsi une porte d’entrée pour comprendre la
 
 La géologie permet également d’interroger les relations entre les sociétés humaines et leur environnement : exploitation des ressources minérales, matériaux de construction, occupation des territoires et héritages géologiques.
 
+## Climat
+{: #climat}
+
+La climatologie permet d’étudier le fonctionnement du système atmosphérique à différentes échelles de temps et d’espace. Si la [météo](#meteo) décrit l’état de l’atmosphère à un instant donné, le climat caractérise les conditions atmosphériques habituelles d’une région et leur variabilité sur le long terme.
+
+Dans ce module, les élèves découvrent les mécanismes qui déterminent les climats et les facteurs naturels et anthropiques qui contribuent à leur évolution.
+
+### Les posters des élèves
+
+{% include posters.html theme="climat" %}
+
 ## Météo
 {: #meteo}
 
@@ -24,20 +35,9 @@ L’observation et l’analyse de données occupent une place centrale dans cet 
 
 Cette démarche permet de passer de l’observation quotidienne du temps qu’il fait à une compréhension plus globale du [système climatique](#climat) et de ses évolutions.
 
-![La station météo de l’École]({{ '/assets/img/posts/bulletins-meteo/IMG-1316.jpg' | relative_url }}){: style="width: 420px"}
+![La station météo de l’École]({{ '/assets/img/posts/bulletins-meteo/IMG-1316.jpg' | relative_url }}){: .photo-centree}
 
-<ul class="pills pills-liens">
+<ul class="pills pills-liens pills-centre">
   <li><a href="{{ '/travaux-de-classe/meteo/tp-donnees-meteorologiques/' | relative_url }}">Lire et interpréter des données météo</a></li>
   <li><a href="{{ '/travaux-de-classe/bulletins-meteo/' | relative_url }}">Nos bulletins météo</a></li>
 </ul>
-
-## Climat
-{: #climat}
-
-La climatologie permet d’étudier le fonctionnement du système atmosphérique à différentes échelles de temps et d’espace. Si la [météo](#meteo) décrit l’état de l’atmosphère à un instant donné, le climat caractérise les conditions atmosphériques habituelles d’une région et leur variabilité sur le long terme.
-
-Dans ce module, les élèves découvrent les mécanismes qui déterminent les climats et les facteurs naturels et anthropiques qui contribuent à leur évolution.
-
-### Les posters des élèves
-
-{% include posters.html theme="climat" %}
