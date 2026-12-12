@@ -3,7 +3,7 @@ title: "La pollution sonore dans le Parc National de Zion"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Carolina Gordon, Bobbie Pesner et John Pilger"
+auteurs: "Carolina, Bobbie et John"
 partie: 2
 ordre: 8
 image: "/assets/img/posts/la-pollution-sonore-dans-le-parc-national-de-zion/la-pollution-sonore-dans-le-parc-nationa-01.jpg"

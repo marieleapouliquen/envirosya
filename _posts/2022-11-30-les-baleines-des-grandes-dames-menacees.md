@@ -3,7 +3,7 @@ title: "Les baleines, des grandes dames menacées"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Juliette Whitecross et Mathilde Fowlkes"
+auteurs: "Juliette et Mathilde"
 partie: 1
 ordre: 3
 image: "/assets/img/posts/les-baleines-des-grandes-dames-menacees/les-baleines-des-grandes-dames-menacees-01.jpg"

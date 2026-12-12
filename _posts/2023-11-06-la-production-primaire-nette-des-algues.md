@@ -3,7 +3,7 @@ title: "La production primaire nette des algues"
 date: "2023-11-06 12:10:00"
 categories: ["travaux"]
 tags: ["sya24", "essai-ecologie"]
-auteurs: "Emily Grimm et Riyo Williams"
+auteurs: "Emily et Riyo"
 ordre: 4
 image: "/assets/img/posts/essais-ecologie-sya24/algues-figure.png"
 source: "Essai_PPN.pdf (SYA Écologie 2023-24), français corrigé en décembre 2026"

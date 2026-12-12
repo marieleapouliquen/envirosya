@@ -3,7 +3,7 @@ title: "Les effets de la pollution sonore sur les chauves-souris"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Beatrice Glassner, Brownwyn Johnson, Aidan Roney et James Johnson"
+auteurs: "Beatrice, Brownwyn, Aidan et James"
 partie: 2
 ordre: 14
 image: "/assets/img/posts/bruit-anthropique-et-communication-des-chauve-souris/bruit-anthropique-et-communication-des-c-01.png"

@@ -3,7 +3,7 @@ title: "Des solutions techniques pour lutter contre la pollution sonore"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Tamzen Lim, Ariadna Llianas et Gabrielle Durand-Morris"
+auteurs: "Tamzen, Ariadna et Gabrielle"
 partie: 2
 ordre: 16
 image: "/assets/img/posts/quelles-solutions-pour-lutter-contre-la-pollution-sonore-dans-le-secteur-de-la-construction/quelles-solutions-pour-lutter-contre-la-01.png"

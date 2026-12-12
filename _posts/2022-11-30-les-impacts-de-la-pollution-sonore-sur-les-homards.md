@@ -3,7 +3,7 @@ title: "Les impacts de la pollution sonore sur les homards"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Evy Langdon et Viara Ivanova"
+auteurs: "Evy et Viara"
 partie: 1
 ordre: 6
 image: "/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/les-impacts-de-la-pollution-sonore-sur-l-01.jpg"

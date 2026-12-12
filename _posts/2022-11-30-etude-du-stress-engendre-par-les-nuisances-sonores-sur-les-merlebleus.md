@@ -3,7 +3,7 @@ title: "Focus sur les populations de Merlebleus"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Zed Zaniah Deas et Ella Victoria Richards"
+auteurs: "Zed et Ella"
 partie: 2
 ordre: 11
 image: "/assets/img/posts/etude-du-stress-engendre-par-les-nuisances-sonores-sur-les-merlebleus/etude-du-stress-engendre-par-les-nuisanc-01.jpg"

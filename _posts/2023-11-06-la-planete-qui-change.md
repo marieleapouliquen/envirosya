@@ -3,7 +3,7 @@ title: "La planète qui change"
 date: "2023-11-06 12:00:00"
 categories: ["travaux"]
 tags: ["sya24", "essai-ecologie"]
-auteurs: "Micaela Lopez, Meghan Pharr et Lilly Zawadzkas"
+auteurs: "Micaela, Meghan et Lilly"
 ordre: 3
 source: "Essai_Climat.pdf (SYA Écologie 2023-24), français corrigé en décembre 2026"
 ---

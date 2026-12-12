@@ -3,7 +3,7 @@ title: "Comment réagissent les organismes exposés au bruit lors des festivals 
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Raina Sachdev et Ayorkor Laryea"
+auteurs: "Raina et Ayorkor"
 partie: 2
 ordre: 12
 image: "/assets/img/posts/les-festivals-de-musique/les-festivals-de-musique-01.jpg"

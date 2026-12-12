@@ -3,7 +3,7 @@ title: "Le comportement des chenilles Monarque exposées au bruit"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Claire Thorn, Charlotte Halpin, Mollie Marcheskie et Isabelle Miller"
+auteurs: "Claire, Charlotte, Mollie et Isabelle"
 partie: 2
 ordre: 13
 image: "/assets/img/posts/le-bruit-des-autoroutes-perturbe-les-papillons-monarques/le-bruit-des-autoroutes-perturbe-les-pap-01.jpg"

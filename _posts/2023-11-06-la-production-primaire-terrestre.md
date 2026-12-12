@@ -3,7 +3,7 @@ title: "La production primaire terrestre : un résumé"
 date: "2023-11-06 12:20:00"
 categories: ["travaux"]
 tags: ["sya24", "essai-ecologie"]
-auteurs: "Mary Pierce et Kyle Sisitsky"
+auteurs: "Mary et Kyle"
 ordre: 2
 source: "Essai_Production_Primaire.pdf (SYA Écologie 2023-24), français corrigé en décembre 2026"
 ---

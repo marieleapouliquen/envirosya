@@ -3,7 +3,7 @@ title: "Les impacts de la pollution sonore générée par le trafic maritime"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Melody Chen et Julia Ashworth"
+auteurs: "Melody et Julia"
 partie: 1
 ordre: 2
 image: "/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/les-impacts-de-la-pollution-sonore-gener-01.png"

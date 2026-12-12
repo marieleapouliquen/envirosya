@@ -3,7 +3,7 @@ title: "Comment la pollution sonore affecte-t-elle les Orques ?"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Hannah Cohen-De la Rosa et Keevan Kearns"
+auteurs: "Hannah et Keevan"
 partie: 1
 ordre: 4
 image: "/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/comment-la-pollution-sonore-affecte-t-el-01.jpg"

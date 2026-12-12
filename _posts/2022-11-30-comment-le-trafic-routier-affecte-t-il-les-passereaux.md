@@ -3,7 +3,7 @@ title: "Comment le trafic routier affecte-t-il les passereaux ?"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Adriana Bussel-Alonso et Michaela Ocko"
+auteurs: "Adriana et Michaela"
 partie: 2
 ordre: 10
 image: "/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/comment-le-trafic-routier-affecte-t-il-l-01.png"

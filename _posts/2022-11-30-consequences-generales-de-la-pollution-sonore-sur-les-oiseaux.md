@@ -3,7 +3,7 @@ title: "Conséquences générales de la pollution sonore sur les oiseaux"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Emma Chun et Julia Weatherholtz"
+auteurs: "Emma et Julia"
 partie: 2
 ordre: 9
 image: "/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/consequences-generales-de-la-pollution-s-01.jpg"

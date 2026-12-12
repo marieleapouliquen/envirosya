@@ -3,7 +3,7 @@ title: "Les effets de la pollution sonore sur les pieuvres"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Katarina Schroeter et Julia Price"
+auteurs: "Katarina et Julia"
 partie: 1
 ordre: 7
 image: "/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/les-effets-de-la-pollution-sonore-sur-le-01.jpg"

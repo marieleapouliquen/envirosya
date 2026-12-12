@@ -3,7 +3,7 @@ title: "En quoi les populations de grenouilles sont-elles impactées par les nui
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Fatoumata Niangadou et Polly Cunningham"
+auteurs: "Fatoumata et Polly"
 partie: 2
 ordre: 15
 image: "/assets/img/posts/comment-les-grenouilles-sont-elles-impactees-par-le-bruit-anthropique/comment-les-grenouilles-sont-elles-impac-01.jpg"

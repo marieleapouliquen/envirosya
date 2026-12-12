@@ -27,5 +27,3 @@
     - { titre: "Événements", url: /evenements/, categorie: evenements }
     - { titre: "Sorties pédagogiques", url: /sorties-pedagogiques/, categorie: sorties }
     - { titre: "Productions audiovisuelles", url: /nos-videos/ }
-- titre: "À propos"
-  url: /a-propos/

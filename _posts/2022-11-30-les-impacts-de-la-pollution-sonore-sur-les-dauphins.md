@@ -3,7 +3,7 @@ title: "Les impacts de la pollution sonore sur les dauphins"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Annika Johnson et Katharine Krag"
+auteurs: "Annika et Katharine"
 partie: 1
 ordre: 5
 image: "/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/les-impacts-de-la-pollution-sonore-sur-l-01.jpg"

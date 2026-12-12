@@ -3,7 +3,7 @@ title: "La pollution sonore sous-marine"
 date: "2022-11-30 12:00:00"
 categories: ["travaux"]
 tags: ["acoustique", "sya22"]
-auteurs: "Elizabeth Oliver et Hazel Klitenic"
+auteurs: "Elizabeth et Hazel"
 partie: 1
 ordre: 1
 image: "/assets/img/posts/la-pollution-sonore-sous-marine/la-pollution-sonore-sous-marine-01.png"

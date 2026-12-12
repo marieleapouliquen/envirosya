@@ -3,7 +3,7 @@ title: "Les parcs nationaux remplissent leur mission"
 date: "2023-10-07 12:00:00"
 categories: ["travaux"]
 tags: ["sya24", "essai-ecologie"]
-auteurs: "S. McNab, M. Pharr, R. Solomon et L. Zawadzkas"
+auteurs: "Stella, Meghan, Lilly et R."
 ordre: 1
 source: "Essai_Parcs_Nationaux.pdf (SYA Écologie 2023-24), français corrigé en décembre 2026"
 ---

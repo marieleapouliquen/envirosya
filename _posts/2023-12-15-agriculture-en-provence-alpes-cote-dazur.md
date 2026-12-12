@@ -3,7 +3,7 @@ title: "L’agriculture en Provence-Alpes-Côte d’Azur"
 date: "2023-12-15 12:00:00"
 categories: ["travaux"]
 tags: ["sya24", "essai-ecologie"]
-auteurs: "Stella McNab et Lilly Zawadzkas"
+auteurs: "Stella et Lilly"
 ordre: 5
 image: "/assets/img/posts/essais-ecologie-sya24/paca-carte.jpg"
 source: "Essai_Agriculture.pdf (SYA Écologie 2023-24), français corrigé en décembre 2026"
