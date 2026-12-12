@@ -1,6 +1,6 @@
 ---
 title: "Enviro'Club"
-permalink: /enviro-club/
+permalink: /club/
 ---
 
 Initié à l’automne 2021, l’**Enviro’Club** prolonge la démarche pédagogique du cours de sciences environnementales en offrant aux élèves volontaires un espace d’échange, de réflexion et d’engagement autour des enjeux environnementaux. Au-delà des enseignements dispensés en classe, le club encourage la curiosité, le partage des connaissances et la mise en œuvre d’initiatives collectives.

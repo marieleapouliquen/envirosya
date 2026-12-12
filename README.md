@@ -23,7 +23,7 @@ Les photos de classe des dossiers `SYA22`, `SYA23` et `SYA24` (à la racine du d
 |---|---|
 | `_posts/` | 16 études d'élèves (pollution sonore, SYA 22, tirées de « SYA22 5. Essais.docx » par `tools/essais_sya.py`) et 14 billets (sorties, évènements, projets) |
 | `travaux-de-classe/` | pages des thèmes du cours (géologie, météo, écologie, acoustique) et leurs sous-pages |
-| `a-propos.md`, `evenements.html`, `sorties-pedagogiques.html`, `nos-videos.md` | rubriques du menu |
+| `a-propos.md`, `evenements.html`, `sorties.html`, `videos.md` | rubriques du menu |
 | `_data/navigation.yml` | menu de la colonne de gauche |
 | `_layouts/theme.html` | page de thème : texte, travaux de classe, activités liées (articles portant le même `tags`) |
 | `assets/css/envirosya.css` | mise en page (couleurs et polices de l'ancien site) |

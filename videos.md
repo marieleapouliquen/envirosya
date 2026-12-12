@@ -1,6 +1,6 @@
 ---
 title: "Productions audiovisuelles"
-permalink: /nos-videos/
+permalink: /videos/
 ---
 Les vidéos réalisées en classe ou dans le cadre de l’Enviro’Club sont publiées sur notre chaîne YouTube.
 

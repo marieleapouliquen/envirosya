@@ -11,13 +11,12 @@
   categorie: travaux
   sous:
     - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
-    - { titre: "Le système Terre", url: /travaux-de-classe/le-systeme-terre/, posters: [climat], prefixes: [/travaux-de-classe/meteo/, /travaux-de-classe/climat/, /travaux-de-classe/bulletins-meteo/] }
-    - { titre: "Écologie", url: /travaux-de-classe/ecologie/, posters: [parcs, eau] }
-    - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
+    - { titre: "Le système Terre", url: /le-systeme-terre/, posters: [climat], prefixes: [/travaux-de-classe/meteo/, /travaux-de-classe/climat/, /travaux-de-classe/bulletins-meteo/] }
+    - { titre: "Écologie", url: /ecologie/, posters: [parcs, eau], prefixes: [/travaux-de-classe/pollution-sonore-et-ecologie/] }
 - titre: "Projets et activités"
   url: /projets-et-activites/
   sous:
-    - { titre: "Enviro'Club", url: /enviro-club/ }
+    - { titre: "Enviro'Club", url: /club/ }
     - { titre: "Événements", url: /evenements/, categorie: evenements }
-    - { titre: "Sorties pédagogiques", url: /sorties-pedagogiques/, categorie: sorties }
-    - { titre: "Productions audiovisuelles", url: /nos-videos/ }
+    - { titre: "Sorties pédagogiques", url: /sorties/, categorie: sorties }
+    - { titre: "Productions audiovisuelles", url: /videos/ }

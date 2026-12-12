@@ -1,6 +1,6 @@
 ---
 title: "Le système Terre"
-permalink: "/travaux-de-classe/le-systeme-terre/"
+permalink: "/le-systeme-terre/"
 layout: "theme"
 ---
 
