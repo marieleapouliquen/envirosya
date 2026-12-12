@@ -2,6 +2,7 @@
 # « prefixe » : les pages dont l'adresse contient ce chemin allument aussi l'entrée
 # « prefixes » : même chose pour une sous-entrée
 # « posters » : thèmes des posters (dossier _posters) rattachés à la sous-entrée
+# « tag » : les articles portant ce mot-clé allument la sous-entrée
 # « categorie » : les articles de cette catégorie allument l'entrée du menu
 - titre: "Accueil"
   url: /
@@ -10,9 +11,9 @@
   prefixe: /travaux-de-classe/
   categorie: travaux
   sous:
-    - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
     - { titre: "Le système Terre", url: /le-systeme-terre/, posters: [climat], prefixes: [/travaux-de-classe/meteo/, /travaux-de-classe/climat/, /travaux-de-classe/bulletins-meteo/] }
-    - { titre: "Les écosystèmes", url: /les-ecosystemes/, posters: [parcs, eau] }
+    - { titre: "Les écosystèmes", url: /les-ecosystemes/, posters: [parcs, eau], tag: essai-ecologie }
+    - { titre: "La pollution sonore", url: /la-pollution-sonore/, tag: acoustique }
 - titre: "Projets et activités"
   url: /projets-et-activites/
   sous:
