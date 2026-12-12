@@ -1,6 +1,6 @@
 ---
 title: "La station météo de l’École"
-permalink: "/travaux-de-classe/meteo-et-climat/station-meteo/"
+permalink: "/travaux-de-classe/meteo/station-meteo/"
 ---
 À la rentrée 2022, une station météo connectée a été installée dans la cour du campus de l’École. Chaque jour, ses mesures sont retransmises sur la plateforme [Wunderground]({{ site.wunderground }}) (station **IRENNE21**), où chacun peut les consulter.
 
@@ -33,6 +33,6 @@ Une station météorologique regroupe plusieurs capteurs. Saurez-vous les reconn
 
 ## Les synthèses climatologiques
 
-Chaque mois, l’analyse des données donne lieu à une synthèse climatologique, affichée à l’École et publiée dans [nos bulletins météo]({{ '/travaux-de-classe/bulletins-meteo/' | relative_url }}). La méthode est détaillée dans le [TP de météorologie]({{ '/travaux-de-classe/meteo-et-climat/tp-donnees-meteorologiques/' | relative_url }}).
+Chaque mois, l’analyse des données donne lieu à une synthèse climatologique, affichée à l’École et publiée dans [nos bulletins météo]({{ '/travaux-de-classe/bulletins-meteo/' | relative_url }}). La méthode est détaillée dans le [TP de météorologie]({{ '/travaux-de-classe/meteo/tp-donnees-meteorologiques/' | relative_url }}).
 
 ![Les synthèses climatologiques affichées à l’École]({{ '/assets/img/posts/meteo-et-climat/syntheses-affichees.jpg' | relative_url }}){: style="width: 420px"}

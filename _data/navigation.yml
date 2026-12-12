@@ -8,7 +8,8 @@
   sous:
     - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
     - { titre: "Géologie", url: /travaux-de-classe/geologie/ }
-    - { titre: "Météo et climat", url: /travaux-de-classe/meteo-et-climat/ }
+    - { titre: "Météo", url: /travaux-de-classe/meteo/ }
+    - { titre: "Climat", url: /travaux-de-classe/climat/ }
     - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }
     - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
 - titre: "Ressources pédagogiques"

@@ -2,7 +2,7 @@
 title: "Bulletins météo"
 permalink: "/travaux-de-classe/bulletins-meteo/"
 ---
-Les synthèses climatologiques mensuelles de la station météo de l’École (station [IRENNE21]({{ site.wunderground }})), établies en classe selon la méthode du [TP de météorologie]({{ '/travaux-de-classe/meteo-et-climat/tp-donnees-meteorologiques/' | relative_url }}).
+Les synthèses climatologiques mensuelles de la station météo de l’École (station [IRENNE21]({{ site.wunderground }})), établies en classe selon la méthode du [TP de météorologie]({{ '/travaux-de-classe/meteo/tp-donnees-meteorologiques/' | relative_url }}).
 
 ![La station météo de l’École]({{ '/assets/img/posts/bulletins-meteo/IMG-1316.jpg' | relative_url }}){: style="width: 300px"}
 

@@ -1,6 +1,6 @@
 ---
 title: "TP : lire et interpréter des données météorologiques"
-permalink: "/travaux-de-classe/meteo-et-climat/tp-donnees-meteorologiques/"
+permalink: "/travaux-de-classe/meteo/tp-donnees-meteorologiques/"
 ---
 *Travaux pratiques de météorologie, SYA 23 (automne 2022).*
 

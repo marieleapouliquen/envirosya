@@ -2,7 +2,7 @@
 title: "Fabriquer des capteurs de qualité de l’air"
 date: "2023-03-07 12:17:19"
 categories: ["evenements"]
-tags: ["climat"]
+tags: ["meteo"]
 image: "/assets/img/posts/fabriquer-des-capteurs-de-qualite-de-lair/photo-04.jpg"
 source: "terraklima.fr/experience-fabriquer-des-capteurs-de-qualite-de-lair/"
 ---

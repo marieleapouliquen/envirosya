@@ -2,7 +2,7 @@
 title: "La station météo"
 date: "2022-12-20 10:00:00"
 categories: ["evenements"]
-tags: ["climat"]
+tags: ["meteo"]
 image: "/assets/img/posts/la-station-meteo/IMG-1316-300x300-1.jpg"
 source: "terraklima.fr/la-station-meteo/"
 ---
