@@ -5,6 +5,7 @@ layout: default
 {%- elsif page.categories contains "sorties" -%}{%- assign rubrique = "Sorties pédagogiques" -%}{%- assign rub_url = "/sorties-pedagogiques/" -%}
 {%- else -%}{%- assign rubrique = "Événements" -%}{%- assign rub_url = "/evenements/" -%}{%- endif -%}
 {%- if page.tags contains "sya22" and page.tags contains "acoustique" -%}{%- assign rubrique = "Pollution sonore et écologie (SYA 22)" -%}{%- assign rub_url = "/travaux-de-classe/pollution-sonore-et-ecologie/" -%}{%- endif -%}
+{%- if page.tags contains "essai-ecologie" -%}{%- assign rubrique = "Essais d’écologie (SYA 24)" -%}{%- assign rub_url = "/travaux-de-classe/ecologie/travaux-sya24/" -%}{%- endif -%}
 <article class="content post">
   <p class="post-meta">
     <a class="sticker" href="{{ rub_url | relative_url }}">{{ rubrique }}</a>

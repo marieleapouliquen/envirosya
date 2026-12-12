@@ -1,0 +1,22 @@
+---
+title: "La planète qui change"
+date: "2023-11-06 12:00:00"
+categories: ["travaux"]
+tags: ["sya24", "essai-ecologie"]
+auteurs: "Micaela Lopez, Meghan Pharr et Lilly Zawadzkas"
+ordre: 3
+source: "Essai_Climat.pdf (SYA Écologie 2023-24), français corrigé en décembre 2026"
+---
+*Résumé d’un article de la NASA : [Earth Observatory, HANPP](https://earthobservatory.nasa.gov/features/HANPP/hanpp.php).*
+
+Avec l’augmentation de la population et le changement climatique, qui risque d’affecter les ressources, une grande question se pose : la Terre sera-t-elle capable de suivre notre rythme ? Plus spécifiquement, les plantes pourront-elles se maintenir malgré nos activités ? Autrement dit, les régions manqueront-elles de nourriture ?
+
+Marc Imhoff, un biophysicien de la NASA, a étudié la productivité végétale mondiale. Pour évaluer la capacité des plantes à subvenir aux besoins de la population humaine, Imhoff mesure la production primaire nette (PPN) annuelle. La PPN est la matière végétale produite au-dessus et au-dessous du sol, dans la nourriture, etc. Après l’enregistrement des données de végétation tous les 16 jours de 1982 à 1998, Imhoff a calculé la moyenne maximale de la végétation pour chaque mois de l’année. La combinaison mensuelle des données de végétation avec la température, l’humidité, les précipitations et la couverture terrestre permet de simuler la croissance des plantes. Avec ces données, Imhoff a ensuite mesuré la quantité de PPN que les humains utilisent en moyenne dans le monde en une année. Il a utilisé les statistiques de consommation de nourriture et de fibres par pays de l’Organisation des Nations unies pour l’alimentation et l’agriculture, avec les données de 1995 pour représenter une année typique. Ensuite, Imhoff a comparé ces résultats aux données sur la population mondiale et sa densité du Centre de données et d’applications socio-économiques de la NASA. À la fin, il a créé une carte qui permet de comparer la production naturelle de végétation et la demande humaine.
+
+Imhoff explique que les populations urbaines consomment beaucoup plus de production primaire qu’elles ne peuvent en produire. Les zones urbaines dépendent donc des réseaux de transport et des infrastructures agricoles. Les endroits où la consommation est plus élevée que la PPN régionale sont ceux où des perturbations de l’approvisionnement en denrées alimentaires, provoquées par exemple par des catastrophes naturelles ou l’insécurité économique, poseraient problème. Les niveaux de consommation élevés sont causés soit par un fort taux de consommation par habitant, soit par de grandes populations où même un faible taux par habitant entraîne une consommation totale élevée. L’augmentation de la population et le manque d’approvisionnement peuvent conduire à la pauvreté dans les pays en développement qui ont été touchés par le terrorisme, la guerre, les maladies et les troubles politiques. L’approvisionnement est donc une question urgente.
+
+Les avancées technologiques peuvent améliorer l’équilibre entre l’offre et la consommation. Selon Imhoff, l’utilisation d’une technologie améliorée, en particulier dans les techniques de récolte et de stockage, peut réduire de moitié la quantité de déchets dans la production agricole. Continuer à améliorer la technologie est donc le prochain objectif.
+
+Stanley Wood, de l’Institut international de recherche sur les politiques alimentaires, et Imhoff soulignent l’importance de la disponibilité et de l’accessibilité de la nourriture, en particulier dans un contexte de concurrence pour les ressources. Ils cherchent à comprendre le flux de PPN entre les pays et discutent de la manière dont le changement climatique peut avoir un impact sur la production alimentaire. Un autre problème est possible : si les États-Unis commencent à utiliser des biocarburants, le prix du maïs va augmenter dans le monde entier, et les populations pauvres des pays où ce maïs est produit auront du mal à acheter de la nourriture.
+
+Malgré la croissance de la population et l’augmentation des niveaux de consommation, nous avons aujourd’hui plus de technologies pour nous aider à étudier ces problèmes et à leur trouver des solutions ! Malgré les difficultés que nous rencontrons, ou que nous pourrions rencontrer, les scientifiques disent qu’avec nos nouvelles technologies, nous pourrons étudier les changements avant qu’ils ne se produisent et mieux les comprendre. Nous pourrons ainsi comprendre à quel point la vie humaine repose sur les plantes et sur leur capacité à réaliser la photosynthèse.

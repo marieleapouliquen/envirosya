@@ -1,0 +1,15 @@
+# Posters d'élèves (SYA 24), français corrigé. Fichiers : assets/posters/<id>.pdf et .jpg, générés par tools/posters/generer.sh
+climat:
+  - { id: carbonifere, titre: "L’évolution du climat à travers les animaux et le charbon au cours du Carbonifère", auteurs: "Addy Locke, Stella McNab et Lilly Zawadzkas" }
+  - { id: terre-boule-de-neige, titre: "La théorie de la Terre « boule de neige »", auteurs: "Medina, Nix et Aerin" }
+  - { id: climat-des-alpes, titre: "L’évolution du climat des Alpes", auteurs: "Hyla Lear, Lucy Myers et Kyle Sisitsky" }
+parcs:
+  - { id: vanoise, titre: "Le parc national de la Vanoise" }
+  - { id: cevennes, titre: "Le parc national des Cévennes" }
+  - { id: forets, titre: "Le parc national de Forêts" }
+  - { id: queyras, titre: "Le parc naturel régional du Queyras" }
+  - { id: pyrenees-catalanes, titre: "Les Pyrénées catalanes", auteurs: "Lucy Myers" }
+  - { id: landes-de-gascogne, titre: "Les Landes de Gascogne" }
+eau:
+  - { id: goutte-a-goutte, titre: "L’irrigation goutte-à-goutte", auteurs: "Kyle Sisitsky" }
+  - { id: aqueducs, titre: "Les aqueducs à Constantinople", auteurs: "Hyla Lear" }
