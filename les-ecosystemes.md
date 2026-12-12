@@ -1,6 +1,6 @@
 ---
-title: "Écologie"
-permalink: "/ecologie/"
+title: "Les écosystèmes"
+permalink: "/les-ecosystemes/"
 layout: "theme"
 ---
 
@@ -14,8 +14,26 @@ Une attention particulière est portée aux écosystèmes locaux et aux interact
 
 <ul class="pills pills-liens">
   <li><a href="{{ '/travaux-de-classe/ecologie/les-forets-tropicales/' | relative_url }}">Les forêts tropicales (SYA 22)</a></li>
-  <li><a href="{{ '/travaux-de-classe/ecologie/travaux-sya24/' | relative_url }}">Essais et posters (SYA 24)</a></li>
 </ul>
+
+### Les essais des élèves
+{: #essais}
+
+{% assign essais = site.posts | where_exp: "p", "p.tags contains 'essai-ecologie'" | sort: "ordre" %}
+<div class="cards">
+{%- for p in essais %}{% include card.html post=p %}{% endfor %}
+</div>
+
+### Les posters des élèves
+{: #posters}
+
+#### Parcs et espaces naturels
+
+{% include posters.html theme="parcs" %}
+
+#### L’eau
+
+{% include posters.html theme="eau" %}
 
 ## Acoustique environnementale
 {: #acoustique}
