@@ -6,14 +6,13 @@ layout: default
   {{ content }}
 </div>
 {%- if page.sous_pages %}
-<section class="panel lime">
-  <h2>Nos travaux de classe</h2>
+<nav class="theme-liens" aria-label="Travaux du thème">
   <ul class="pills">
     {%- for s in page.sous_pages %}
     <li><a href="{% if s.url contains '://' %}{{ s.url }}{% else %}{{ s.url | relative_url }}{% endif %}">{{ s.titre }}</a></li>
     {%- endfor %}
   </ul>
-</section>
+</nav>
 {%- endif %}
 {%- if page.tag %}
 {%- assign liees = site.posts | where_exp: "p", "p.tags contains page.tag" %}

@@ -39,6 +39,43 @@ header_title: "Accueil"
   </ul>
 </section>
 
+<section class="derniers">
+  <h2>Nos travaux</h2>
+  <p>Les écrits et les posters réalisés par les élèves.</p>
+  <div class="cards">
+    {%- comment -%} Les trois écrits les plus récents qui ont une image, puis les posters marqués « accueil » {%- endcomment -%}
+    {%- assign n = 0 %}
+    {%- assign ecrits = site.posts | where_exp: "p", "p.categories contains 'travaux'" | where_exp: "p", "p.auteurs" %}
+    {%- for p in ecrits %}{% if n < 3 %}{% assign img = site.static_files | where: "path", p.image | first %}{% if img %}{% include card.html post=p %}{% assign n = n | plus: 1 %}{% endif %}{% endif %}{% endfor %}
+    {%- for groupe in site.data.posters %}{% for p in groupe[1] %}{% if p.accueil %}
+    {%- assign pdf = '/assets/posters/' | append: p.id | append: '.pdf' | relative_url %}
+    <article class="card">
+      <a class="card-img card-poster" href="{{ pdf }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/posters/' | append: p.id | append: '.jpg' | relative_url }}" alt="" loading="lazy"></a>
+      <div class="card-body">
+        <h3><a href="{{ pdf }}">{{ p.titre }}</a></h3>
+        <p class="card-meta">Poster (PDF){% if p.auteurs %} · par {{ p.auteurs }}{% endif %}</p>
+      </div>
+    </article>
+    {%- endif %}{% endfor %}{% endfor %}
+  </div>
+  <ul class="pills pills-liens">
+    <li><a href="{{ '/travaux-de-classe/ecologie/travaux-sya24/' | relative_url }}">Essais et posters d’écologie</a></li>
+    <li><a href="{{ '/travaux-de-classe/climat/posters-climats-du-passe/' | relative_url }}">Posters sur les climats du passé</a></li>
+    <li><a href="{{ '/travaux-de-classe/pollution-sonore-et-ecologie/' | relative_url }}">Études sur la pollution sonore</a></li>
+  </ul>
+</section>
+
+<section class="derniers">
+  <h2>Nos dernières sorties</h2>
+  <div class="cards">
+    {%- assign sorties = site.posts | where_exp: "p", "p.categories contains 'sorties'" %}
+    {%- for p in sorties limit: 3 %}{% include card.html post=p %}{% endfor %}
+  </div>
+  <ul class="pills pills-liens">
+    <li><a href="{{ '/sorties-pedagogiques/' | relative_url }}">Toutes les sorties pédagogiques</a></li>
+  </ul>
+</section>
+
 <h2 class="home-titre">Projets emblématiques</h2>
 
 <section class="panel cyan meteo">
@@ -63,11 +100,4 @@ header_title: "Accueil"
     <p><a class="btn" href="{{ '/raconter-lenvironnement-en-cartes-postales-sonores/' | relative_url }}">Nos cartes postales sonores</a></p>
   </div>
   <a href="{{ '/raconter-lenvironnement-en-cartes-postales-sonores/' | relative_url }}"><img src="{{ '/assets/img/site/au-fil.jpg' | relative_url }}" alt="Carte de Rennes et de ses environs avec les points d’écoute des élèves" width="988" height="542" loading="lazy"></a>
-</section>
-
-<section class="derniers">
-  <h2>Derniers articles</h2>
-  <div class="cards">
-    {%- for p in site.posts limit: 6 %}{% include card.html post=p %}{% endfor %}
-  </div>
 </section>

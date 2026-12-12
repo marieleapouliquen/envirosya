@@ -4,8 +4,6 @@ permalink: "/travaux-de-classe/bulletins-meteo/"
 ---
 Les synthèses climatologiques mensuelles de la station météo de l’École (station [IRENNE21]({{ site.wunderground }})), établies en classe selon la méthode du [TP de météorologie]({{ '/travaux-de-classe/meteo/tp-donnees-meteorologiques/' | relative_url }}).
 
-![La station météo de l’École]({{ '/assets/img/posts/bulletins-meteo/IMG-1316.jpg' | relative_url }}){: style="width: 300px"}
-
 ## Septembre 2022
 
 **Caractères dominants du mois.** Normalement, la température moyenne à Rennes pour le mois de septembre est de 16 °C, mais septembre 2022 est plus chaud que la normale, notamment pendant la première moitié du mois. La moyenne journalière tourne autour de 22 °C entre le 1er et le 14 septembre puis redescend vers une valeur plus proche de la normale à partir du 15. Les précipitations sont irrégulières (20 jours avec moins de 2 mm de pluie) avec quelques averses. Le cumul est dans la normale : 50,7 mm sur le mois d’après la station.
