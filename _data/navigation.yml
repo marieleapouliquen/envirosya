@@ -6,7 +6,7 @@
   url: /travaux-de-classe/
   categorie: travaux
   sous:
-    - { titre: "Introduction et programme", url: /travaux-de-classe/introduction/ }
+    - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
     - { titre: "Géologie et paysages", url: /travaux-de-classe/geologie-et-paysages/ }
     - { titre: "Météo et climat", url: /travaux-de-classe/meteo-et-climat/ }
     - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }

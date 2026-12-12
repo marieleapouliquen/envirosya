@@ -1,6 +1,6 @@
 ---
-title: "Introduction et programme"
-permalink: "/travaux-de-classe/introduction/"
+title: "Le cours Enviro'SYA"
+permalink: "/le-cours/"
 ---
 
 ### L'Ecole

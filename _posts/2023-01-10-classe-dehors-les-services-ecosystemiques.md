@@ -3,7 +3,7 @@ title: "Classe dehors : « Les services écosystémiques »"
 date: "2023-01-10 09:56:20"
 categories: ["sorties"]
 tags: ["ecologie"]
-image: "/assets/img/posts/classe-dehors-les-services-ecosystemiques/classe-en-plein-air.png"
+image: "/assets/img/posts/classe-dehors-les-services-ecosystemiques/marche-decoute.jpg"
 source: "terraklima.fr/sortie-terrain-decouvrir-les-fonctions-systemiques-aux-gayeulles/"
 ---
 
@@ -30,3 +30,13 @@ Après cette marche d’écoute, nous partageons nos observations et nos impress
 Suite à ces explications, chaque élève pioche deux cartes indiquant chacune un type de service écosystémique à illustrer à partir des éléments présents localement.
 
 ![]({{ '/assets/img/posts/classe-dehors-les-services-ecosystemiques/image-ecosys-fct.png' | relative_url }})
+
+### L’atelier en images
+
+<div class="gallery">
+  <a href="{{ '/assets/img/posts/classe-dehors-les-services-ecosystemiques/marche-decoute.jpg' | relative_url }}"><img src="{{ '/assets/img/posts/classe-dehors-les-services-ecosystemiques/marche-decoute.jpg' | relative_url }}" alt="Les élèves, de dos, marchent sur un chemin bordé d’arbres" loading="lazy"></a>
+  <a href="{{ '/assets/img/posts/classe-dehors-les-services-ecosystemiques/etang-des-gayeulles.jpg' | relative_url }}"><img src="{{ '/assets/img/posts/classe-dehors-les-services-ecosystemiques/etang-des-gayeulles.jpg' | relative_url }}" alt="Un étang du parc, bordé d’arbres, avec des oiseaux sur l’eau" loading="lazy"></a>
+  <a href="{{ '/assets/img/posts/classe-dehors-les-services-ecosystemiques/plan-du-parc.jpg' | relative_url }}"><img src="{{ '/assets/img/posts/classe-dehors-les-services-ecosystemiques/plan-du-parc.jpg' | relative_url }}" alt="Plan du parc des Gayeulles dessiné à la main" loading="lazy"></a>
+</div>
+
+*La marche d’écoute, un étang et le plan du parc des Gayeulles.*
