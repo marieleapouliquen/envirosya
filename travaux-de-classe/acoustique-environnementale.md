@@ -2,7 +2,6 @@
 title: "Acoustique environnementale"
 permalink: "/travaux-de-classe/acoustique-environnementale/"
 layout: "theme"
-tag: "acoustique"
 sous_pages: [{"titre": "Impacts écologiques de la pollution sonore (SYA 22)", "url": "/travaux-de-classe/pollution-sonore-et-ecologie/"}]
 ---
 

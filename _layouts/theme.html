@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{%- comment -%} Page d'un thème des « Travaux de classe » : texte, travaux de classe, activités et sorties liées {%- endcomment -%}
+{%- comment -%} Page d'un thème des « Travaux de classe » : texte et liens vers les travaux {%- endcomment -%}
 <div class="content">
   {{ content }}
 </div>
@@ -13,15 +13,4 @@ layout: default
     {%- endfor %}
   </ul>
 </nav>
-{%- endif %}
-{%- if page.tag %}
-{%- assign liees = site.posts | where_exp: "p", "p.tags contains page.tag" %}
-{%- if liees.size > 0 %}
-<section class="related">
-  <h2>Activités et sorties pédagogiques</h2>
-  <div class="cards">
-    {%- for p in liees %}{% include card.html post=p %}{% endfor %}
-  </div>
-</section>
-{%- endif %}
 {%- endif %}
