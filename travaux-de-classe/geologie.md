@@ -1,9 +1,8 @@
 ---
-title: "Géologie et paysages"
-permalink: "/travaux-de-classe/geologie-et-paysages/"
+title: "Géologie"
+permalink: "/travaux-de-classe/geologie/"
 layout: "theme"
 tag: "geologie"
-sous_pages: [{"titre": "Paysages de France (SYA 23)", "url": "/travaux-de-classe/geologie-et-paysages/paysages-de-france/"}]
 ---
 
 Les paysages que nous observons sont le résultat d’une longue histoire géologique et de processus qui se poursuivent encore aujourd’hui. La nature des roches, leur organisation, les mouvements tectoniques et les processus d’érosion contribuent à façonner les reliefs et à déterminer les caractéristiques des milieux.

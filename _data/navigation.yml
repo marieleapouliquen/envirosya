@@ -7,7 +7,7 @@
   categorie: travaux
   sous:
     - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
-    - { titre: "Géologie et paysages", url: /travaux-de-classe/geologie-et-paysages/ }
+    - { titre: "Géologie", url: /travaux-de-classe/geologie/ }
     - { titre: "Météo et climat", url: /travaux-de-classe/meteo-et-climat/ }
     - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }
     - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
