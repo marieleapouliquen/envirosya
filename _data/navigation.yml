@@ -1,15 +1,17 @@
-# Menu de la colonne de gauche (ordre de l'ancien site, mars 2023)
-- titre: "À propos"
-  url: /a-propos/
+# Menu de la colonne de gauche (architecture de décembre 2026 ; les adresses des pages n'ont pas changé)
+# « categorie » : les articles de cette catégorie allument l'entrée du menu
+- titre: "Accueil"
+  url: /
 - titre: "Travaux de classe"
   url: /travaux-de-classe/
+  categorie: travaux
   sous:
-    - { titre: "Introduction", url: /travaux-de-classe/introduction/ }
+    - { titre: "Introduction et programme", url: /travaux-de-classe/introduction/ }
     - { titre: "Géologie et paysages", url: /travaux-de-classe/geologie-et-paysages/ }
     - { titre: "Météo et climat", url: /travaux-de-classe/meteo-et-climat/ }
     - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }
     - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
-- titre: "Fiches de cours"
+- titre: "Ressources pédagogiques"
   url: /fiches-de-cours/
   sous:
     - { titre: "Écologie", url: /fiches-de-cours/ecologie/ }
@@ -18,9 +20,12 @@
     - { titre: "Océanographie", url: /fiches-de-cours/oceanographie/ }
     - { titre: "Physico-chimie de l'atmosphère", url: /fiches-de-cours/physico-chimie-de-latmosphere/ }
     - { titre: "Pollution de l'air", url: /fiches-de-cours/pollution-de-lair/ }
-- titre: "Évènements"
-  url: /evenements/
-- titre: "Sorties pédagogiques"
-  url: /sorties-pedagogiques/
-- titre: "Nos vidéos"
-  url: /nos-videos/
+- titre: "Projets et activités"
+  url: /projets-et-activites/
+  sous:
+    - { titre: "Enviro'Club", url: /enviro-club/ }
+    - { titre: "Événements", url: /evenements/, categorie: evenements }
+    - { titre: "Sorties pédagogiques", url: /sorties-pedagogiques/, categorie: sorties }
+    - { titre: "Productions audiovisuelles", url: /nos-videos/ }
+- titre: "À propos"
+  url: /a-propos/

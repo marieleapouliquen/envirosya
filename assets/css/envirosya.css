@@ -23,7 +23,7 @@ a:hover{color:var(--vert)}
 .side .logo{display:block;padding:22px 20px 18px}
 .side .logo img{width:160px;margin:0 auto}
 .side ul{list-style:none;margin:0;padding:0}
-#side-nav>ul>li>a{display:block;padding:20px 22px;background:var(--sable2);color:#000;text-decoration:none;font-weight:500;font-size:14px;line-height:1.35;border-bottom:1px solid var(--sable3)}
+#side-nav>ul>li>a{display:block;padding:14px 22px;background:var(--sable2);color:#000;text-decoration:none;font-weight:500;font-size:14px;line-height:1.35;border-bottom:1px solid var(--sable3)}
 #side-nav>ul>li>a:hover,#side-nav>ul>li.current>a{background:var(--ardoise);color:#fff}
 #side-nav .sub{background:var(--sable);padding:6px 0 8px}
 #side-nav .sub a{display:block;padding:6px 22px 6px 30px;color:#000;font-size:13.5px;text-decoration:none;line-height:1.35}
@@ -69,20 +69,29 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 .panel.cyan a:not(.btn){color:#fff}
 .panel.peach{background:var(--creme)}
 .panel p{font-size:15px}
+.home-titre{font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:22px;color:var(--vert);margin:44px 0 18px}
 .meteo,.sons{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.intro-text{columns:2;column-gap:44px;margin-bottom:18px}
-.intro-text p{margin:0 0 1em;orphans:3;widows:3}
-.panel .intro-chapo{font-size:17px;line-height:1.55}
+.intro{text-align:center;text-wrap:balance}
+.intro>*{max-width:720px;margin-left:auto;margin-right:auto}
+.panel.intro h2{font-size:28px;margin:0 auto 14px}
+.panel .intro-chapo{font-size:19px;font-weight:500;line-height:1.5;margin:0 auto 18px}
+.intro p:last-child{margin:24px 0 0;max-width:none}
+.demarche{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 36px}
+.demarche section{padding:24px 26px 26px;background:#fff;border:1px solid #ece7dc;border-top:6px solid var(--mousse);border-radius:20px}
+.demarche .d-mesure{border-top-color:var(--ardoise)}
+.demarche .d-sensible{border-top-color:var(--orange)}
+.demarche h3{margin:0 0 10px;font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:18px;line-height:1.35}
+.demarche p{margin:0;font-size:15px;line-height:1.65}
+.intro-site{text-wrap:balance;max-width:720px;margin:0 auto 36px;text-align:center;font-size:16px}
 .meteo-side{text-align:center}
 .meteo-side img{width:220px;margin:0 auto 14px;border-radius:50%;border:4px solid #fff}
 .sons img{border-radius:6px}
 .rubriques{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
 .mosaic{display:grid;grid-template-columns:repeat(3,110px);gap:10px}
 .mosaic img{width:110px;height:110px;object-fit:cover;border-radius:4px}
-.rubriques-list{list-style:none;margin:0;padding:0;text-align:center}
-.rubriques-list a{display:inline-block;padding:4px 0;font-family:"RocknRoll One",Roboto,sans-serif;font-size:24px;text-decoration:none;line-height:1.5}
-.rubriques-list a:hover{text-decoration:underline}
-.r-bleu{color:var(--bleu)}.r-vert{color:var(--vert)}.r-terre{color:var(--terre)}.r-ecorce{color:var(--ecorce)}
+.rubriques-list{list-style:none;margin:0 auto;padding:0;width:100%;max-width:380px;display:grid;gap:12px}
+.rubriques-list a{display:block;padding:11px 24px;border-radius:30px;background:#fff;color:var(--vert);text-align:center;font-family:"RocknRoll One",Roboto,sans-serif;font-size:18px;line-height:1.45;text-decoration:none;transition:background .15s,color .15s}
+.rubriques-list a:hover{background:var(--vert);color:#fff}
 .pills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
 .pills a{display:inline-block;padding:10px 20px;border-radius:30px;background:#fff;color:#000;text-decoration:none;font-weight:500}
 .pills a:hover{background:var(--sable)}
@@ -129,6 +138,13 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 .post-nav a:hover{color:var(--vert)}
 .post-nav .next{text-align:right;margin-left:auto}
 
+/* ---- Encadré d'archive, sur toutes les pages ---- */
+.archive{width:100%;max-width:1120px;margin:0 auto;padding:0 40px 40px}
+.layout-post .archive,.layout-page .archive{max-width:900px}
+.archive-box{padding:22px 28px;background:var(--creme);border:1px solid var(--sable2);border-radius:24px}
+.archive h2{margin:0 0 6px;font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:17px;line-height:1.4;color:var(--ecorce)}
+.archive p{margin:0;font-size:14px;line-height:1.6}
+
 /* ---- Pied de page ---- */
 .site-footer{padding:26px 40px 30px;text-align:center;font-size:13px;color:#000;border-top:1px solid #eee}
 .site-footer p{margin:0 0 4px}
@@ -136,7 +152,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 
 /* ---- Écrans moyens et mobiles ---- */
 @media (max-width:1100px){
-  .intro-text{columns:1}
+  .demarche{grid-template-columns:1fr}
   .meteo,.sons{grid-template-columns:1fr;gap:24px}
   .rubriques{grid-template-columns:1fr}
   .mosaic{justify-content:center}
@@ -158,7 +174,8 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
   .wrap>.page{display:contents}
   .page-header{order:0}
   main{order:1}
-  .site-footer{order:2}
+  .archive,.site-footer{order:2}
+  .archive{padding:0 20px 32px}
   .page-header{padding:30px 20px}
   main{padding:32px 20px 44px}
   .panel{border-radius:36px;padding:32px 26px}
@@ -166,7 +183,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 @media (max-width:520px){
   .mosaic{grid-template-columns:repeat(3,1fr)}
   .mosaic img{width:100%;height:auto;aspect-ratio:1}
-  .rubriques-list a{font-size:20px}
+  .rubriques-list a{font-size:17px}
   .page-header-title{font-size:22px;letter-spacing:2px}
   .post-nav{flex-direction:column}
   .post-nav a{max-width:none}

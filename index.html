@@ -5,16 +5,27 @@ header_title: "Accueil"
 ---
 <section class="panel pink intro">
   <h2>Les Sciences Environnementales<br>à School Year Abroad France</h2>
-  <p class="intro-chapo"><strong>Comprendre les systèmes terrestres, explorer les milieux et apprendre à observer l’environnement.</strong></p>
-  <div class="intro-text">
+  <p class="intro-chapo">Comprendre les systèmes terrestres, explorer les milieux et apprendre à observer l’environnement.</p>
   <p>Le programme de sciences environnementales de School Year Abroad France propose aux élèves une exploration scientifique de leur environnement, à travers les géosciences, la climatologie et l’écologie.</p>
-  <p>L’enseignement associe l’acquisition de connaissances scientifiques à des démarches d’observation, d’investigation et d’expérimentation. En classe comme sur le terrain, les élèves sont invités à étudier les paysages, à comprendre les processus qui régissent le fonctionnement de la Terre, à observer les écosystèmes et à interroger les relations entre les sociétés humaines et leur environnement.</p>
-  <p>Une place particulière est accordée à l’observation et à la mesure des phénomènes environnementaux : station météorologique, capteurs de qualité de l’air, analyse des paysages sonores ou encore étude des microclimats urbains. Ces outils permettent de confronter les connaissances théoriques à des phénomènes observables et à des données recueillies dans l’environnement quotidien.</p>
-  <p>Le programme fait également une place à l’expérience sensible des milieux. Écouter, observer, ressentir, décrire : autant de façons d’aborder l’environnement et de développer une attention à ses différentes composantes.</p>
-  <p>Ce site rassemble des ressources pédagogiques, des travaux de classe, des projets collectifs et des activités développés dans le cadre de cet enseignement et de l’Enviro’Club.</p>
-  </div>
   <p><a class="btn" href="{{ '/a-propos/' | relative_url }}">En savoir +</a></p>
 </section>
+
+<div class="demarche">
+  <section class="d-terrain">
+    <h3>En classe et sur le terrain</h3>
+    <p>L’enseignement associe l’acquisition de connaissances scientifiques à des démarches d’observation, d’investigation et d’expérimentation. En classe comme sur le terrain, les élèves sont invités à étudier les paysages, à comprendre les processus qui régissent le fonctionnement de la Terre, à observer les écosystèmes et à interroger les relations entre les sociétés humaines et leur environnement.</p>
+  </section>
+  <section class="d-mesure">
+    <h3>Observer et mesurer</h3>
+    <p>Une place particulière est accordée à l’observation et à la mesure des phénomènes environnementaux : station météorologique, capteurs de qualité de l’air, analyse des paysages sonores ou encore étude des microclimats urbains. Ces outils permettent de confronter les connaissances théoriques à des phénomènes observables et à des données recueillies dans l’environnement quotidien.</p>
+  </section>
+  <section class="d-sensible">
+    <h3>Écouter et ressentir</h3>
+    <p>Le programme fait également une place à l’expérience sensible des milieux. Écouter, observer, ressentir, décrire : autant de façons d’aborder l’environnement et de développer une attention à ses différentes composantes.</p>
+  </section>
+</div>
+
+<p class="intro-site">Ce site rassemble des ressources pédagogiques, des travaux de classe, des projets collectifs et des activités développés dans le cadre de cet enseignement et de l’Enviro’Club.</p>
 
 <section class="panel lime rubriques">
   <div class="mosaic" aria-hidden="true">
@@ -22,12 +33,14 @@ header_title: "Accueil"
     {%- for v in vignettes %}<img src="{{ '/assets/img/site/' | append: v | relative_url }}" alt="" width="150" height="150" loading="lazy">{% endfor %}
   </div>
   <ul class="rubriques-list">
-    <li><a class="r-bleu" href="{{ '/travaux-de-classe/' | relative_url }}">Travaux de classe</a></li>
-    <li><a class="r-vert" href="{{ '/sorties-pedagogiques/' | relative_url }}">Sorties pédagogiques</a></li>
-    <li><a class="r-terre" href="{{ '/evenements/' | relative_url }}">Évènements à l’école</a></li>
-    <li><a class="r-ecorce" href="{{ '/nos-videos/' | relative_url }}">Nos vidéos</a></li>
+    <li><a href="{{ '/travaux-de-classe/' | relative_url }}">Travaux de classe</a></li>
+    <li><a href="{{ '/fiches-de-cours/' | relative_url }}">Ressources pédagogiques</a></li>
+    <li><a href="{{ '/projets-et-activites/' | relative_url }}">Projets et activités</a></li>
+    <li><a href="{{ '/a-propos/' | relative_url }}">À propos</a></li>
   </ul>
 </section>
+
+<h2 class="home-titre">Projets emblématiques</h2>
 
 <section class="panel cyan meteo">
   <div>

@@ -1,5 +1,5 @@
 ---
-title: "Introduction"
+title: "Introduction et programme"
 permalink: "/travaux-de-classe/introduction/"
 ---
 

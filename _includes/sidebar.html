@@ -4,16 +4,22 @@
     <ul>
       {%- for item in site.data.navigation %}
       {%- assign current = false %}
-      {%- if page.url contains item.url %}{% assign current = true %}{% endif %}
-      {%- if item.url == "/travaux-de-classe/" and page.categories contains "travaux" %}{% assign current = true %}{% endif %}
-      {%- if item.url == "/evenements/" and page.categories contains "evenements" %}{% assign current = true %}{% endif %}
-      {%- if item.url == "/sorties-pedagogiques/" and page.categories contains "sorties" %}{% assign current = true %}{% endif %}
+      {%- if page.url == item.url %}{% assign current = true %}{% endif %}
+      {%- if item.url != "/" and page.url contains item.url %}{% assign current = true %}{% endif %}
+      {%- if item.categorie and page.categories contains item.categorie %}{% assign current = true %}{% endif %}
+      {%- for s in item.sous %}
+      {%- if page.url contains s.url %}{% assign current = true %}{% endif %}
+      {%- if s.categorie and page.categories contains s.categorie %}{% assign current = true %}{% endif %}
+      {%- endfor %}
       <li{% if current %} class="current"{% endif %}>
         <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.titre }}</a>
         {%- if item.sous %}
         <ul class="sub">
           {%- for s in item.sous %}
-          <li{% if page.url contains s.url %} class="current"{% endif %}><a href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.titre }}</a></li>
+          {%- assign sub_current = false %}
+          {%- if page.url contains s.url %}{% assign sub_current = true %}{% endif %}
+          {%- if s.categorie and page.categories contains s.categorie %}{% assign sub_current = true %}{% endif %}
+          <li{% if sub_current %} class="current"{% endif %}><a href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.titre }}</a></li>
           {%- endfor %}
         </ul>
         {%- endif %}
