@@ -14,14 +14,17 @@ layout: default
   </ul>
 </nav>
 {%- endif %}
-{%- if page.tag %}
-{%- assign liees = site.posts | where_exp: "p", "p.tags contains page.tag" %}
-{%- if liees.size > 0 %}
+{%- assign tags = page.tags_lies %}
+{%- if page.tag %}{% assign tags = page.tag | split: "," %}{% endif %}
+{%- if tags %}
 <section class="related">
   <h2>Activités et sorties pédagogiques</h2>
   <div class="cards">
-    {%- for p in liees %}{% include card.html post=p %}{% endfor %}
+    {%- for p in site.posts %}
+    {%- assign lie = false %}
+    {%- for t in tags %}{% if p.tags contains t %}{% assign lie = true %}{% endif %}{% endfor %}
+    {%- if lie %}{% include card.html post=p %}{% endif %}
+    {%- endfor %}
   </div>
 </section>
-{%- endif %}
 {%- endif %}

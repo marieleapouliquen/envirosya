@@ -19,6 +19,7 @@
           {%- for s in item.sous %}
           {%- assign sub_current = false %}
           {%- if page.url contains s.url %}{% assign sub_current = true %}{% endif %}
+          {%- for x in s.prefixes %}{% if page.url contains x %}{% assign sub_current = true %}{% endif %}{% endfor %}
           {%- if s.categorie and page.categories contains s.categorie %}{% assign sub_current = true %}{% endif %}
           <li{% if sub_current %} class="current"{% endif %}><a href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.titre }}</a></li>
           {%- endfor %}
