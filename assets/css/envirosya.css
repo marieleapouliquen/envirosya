@@ -3,8 +3,8 @@
    Colonne de menu sable, bandeau vert mousse, panneaux arrondis argile, sauge, ardoise et crème.
    Titres Ranchers / RocknRoll One, texte Roboto. */
 :root{
-  --sable:#f5ecd3; --sable2:#ebdcb2; --sable3:#dccb9b; --mousse:#4f7a5b; --sauge:#dce6cf; --ardoise:#3a6f86; --argile:#f1dccf; --creme:#f7f0e6;
-  --vert:#2c6650; --bleu:#2b607a; --orange:#c98a4b; --terre:#95492a; --ecorce:#5e4638; --encre:#23261f;
+  --sable:#fce8a4; --sable2:#f5d476; --sable3:#e6c05a; --mousse:#3f8757; --sauge:#cfe7ad; --ardoise:#1f7c9b; --argile:#fbcfb8; --creme:#fef0dd;
+  --vert:#1d6b50; --bleu:#1a5f82; --orange:#eda03c; --terre:#a03d17; --ecorce:#5e4030; --encre:#23261f;
   --side:200px;
 }
 *{box-sizing:border-box}
