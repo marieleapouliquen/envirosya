@@ -1,9 +1,11 @@
 # Menu de la colonne de gauche (architecture de décembre 2026 ; les adresses des pages n'ont pas changé)
+# « prefixe » : les pages dont l'adresse contient ce chemin allument aussi l'entrée
 # « categorie » : les articles de cette catégorie allument l'entrée du menu
 - titre: "Accueil"
   url: /
-- titre: "Travaux de classe"
-  url: /travaux-de-classe/
+- titre: "Enviro'SYA"
+  url: /presentation/
+  prefixe: /travaux-de-classe/
   categorie: travaux
   sous:
     - { titre: "Le cours Enviro'SYA", url: /le-cours/ }
@@ -12,15 +14,6 @@
     - { titre: "Climat", url: /travaux-de-classe/climat/ }
     - { titre: "Écologie", url: /travaux-de-classe/ecologie/ }
     - { titre: "Acoustique environnementale", url: /travaux-de-classe/acoustique-environnementale/ }
-- titre: "Ressources pédagogiques"
-  url: /fiches-de-cours/
-  sous:
-    - { titre: "Écologie", url: /fiches-de-cours/ecologie/ }
-    - { titre: "Géologie", url: /fiches-de-cours/geologie/ }
-    - { titre: "Climatologie", url: /fiches-de-cours/climatologie/ }
-    - { titre: "Océanographie", url: /fiches-de-cours/oceanographie/ }
-    - { titre: "Physico-chimie de l'atmosphère", url: /fiches-de-cours/physico-chimie-de-latmosphere/ }
-    - { titre: "Pollution de l'air", url: /fiches-de-cours/pollution-de-lair/ }
 - titre: "Projets et activités"
   url: /projets-et-activites/
   sous:

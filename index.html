@@ -25,7 +25,7 @@ header_title: "Accueil"
   </section>
 </div>
 
-<p class="intro-site">Ce site rassemble des ressources pédagogiques, des travaux de classe, des projets collectifs et des activités développés dans le cadre de cet enseignement et de l’Enviro’Club.</p>
+<p class="intro-site">Ce site rassemble des travaux de classe, des projets collectifs et des activités développés dans le cadre de cet enseignement et de l’Enviro’Club.</p>
 
 <section class="panel lime rubriques">
   <div class="mosaic" aria-hidden="true">
@@ -33,8 +33,7 @@ header_title: "Accueil"
     {%- for v in vignettes %}<img src="{{ '/assets/img/site/' | append: v | relative_url }}" alt="" width="150" height="150" loading="lazy">{% endfor %}
   </div>
   <ul class="rubriques-list">
-    <li><a href="{{ '/travaux-de-classe/' | relative_url }}">Travaux de classe</a></li>
-    <li><a href="{{ '/fiches-de-cours/' | relative_url }}">Ressources pédagogiques</a></li>
+    <li><a href="{{ '/presentation/' | relative_url }}">Enviro’SYA</a></li>
     <li><a href="{{ '/projets-et-activites/' | relative_url }}">Projets et activités</a></li>
     <li><a href="{{ '/a-propos/' | relative_url }}">À propos</a></li>
   </ul>

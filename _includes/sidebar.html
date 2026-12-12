@@ -6,6 +6,7 @@
       {%- assign current = false %}
       {%- if page.url == item.url %}{% assign current = true %}{% endif %}
       {%- if item.url != "/" and page.url contains item.url %}{% assign current = true %}{% endif %}
+      {%- if item.prefixe and page.url contains item.prefixe %}{% assign current = true %}{% endif %}
       {%- if item.categorie and page.categories contains item.categorie %}{% assign current = true %}{% endif %}
       {%- for s in item.sous %}
       {%- if page.url contains s.url %}{% assign current = true %}{% endif %}

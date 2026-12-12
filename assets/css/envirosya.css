@@ -103,6 +103,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 .theme:hover{transform:translateY(-3px);color:#000}
 .theme strong{font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:21px;line-height:1.3}
 .theme span{font-size:14.5px}
+.themes-simple .theme{min-height:110px;padding:22px 24px;align-items:center;justify-content:center;text-align:center}
 .t-intro{background:var(--sable)}.t-geo{background:var(--creme)}.t-meteo{background:var(--ardoise);color:#fff}.t-meteo:hover{color:#fff}.t-climat{background:#c5e1ec}.t-eco{background:var(--sauge)}.t-ac{background:var(--argile)}
 @media (prefers-reduced-motion:reduce){.theme{transition:none}.theme:hover{transform:none}}
 
@@ -202,10 +203,6 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:44px 40px 56px;min
 /* ---- Graphiques côte à côte (bulletins météo) ---- */
 .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0 28px}
 .content .charts img{margin:0;width:100%;max-height:none}
-/* Fiches de cours (déplacées depuis Terra Klima) */
-.fiches-titre{font-family:"RocknRoll One",Roboto,sans-serif;font-weight:400;font-size:24px;color:var(--vert);margin:1.6em 0 .2em}
-.fiches-titre a{color:inherit;text-decoration:none}
-.fiches-titre a:hover{text-decoration:underline}
 
 /* ---- Posters d'élèves ---- */
 .posters{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px;margin:20px 0 32px}
